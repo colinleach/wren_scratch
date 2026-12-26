@@ -101,6 +101,7 @@ classes -->|static-fields| static-fields["camp-badges"]
 style static-fields fill:#0f0
 
 classes -->|inheritance| inheritance["wizards-and-warriors"]
+style inheritance fill:#0f0
 
 inheritance -->|type-checking| type-checking["recycling-robot"]
 maps -->|type-checking| type-checking["recycling-robot"]

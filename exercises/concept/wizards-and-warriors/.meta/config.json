@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "wizards-and-warriors.wren"
+    ],
+    "test": [
+      "wizards-and-warriors.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "csharp/wizards-and-warriors"
+  ],
+  "blurb": "Learn about inheritance by letting wizards and warriors fight in a game."
+}

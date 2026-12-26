@@ -367,6 +367,19 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "wizards-and-warriors",
+        "name": "Wizards and Warriors",
+        "uuid": "ef475270-614e-4969-90b8-411447c22585",
+        "difficulty": 5,
+        "concepts": [
+          "inheritance"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1507,6 +1520,11 @@
       "uuid": "d3f24f9f-468d-4926-aa3b-bffd99e2118a",
       "slug": "static-fields",
       "name": "Static Fields"
+    },
+    {
+      "uuid": "2d474be3-9fd1-46eb-96a2-6237332462a7",
+      "slug": "inheritance",
+      "name": "Inheritance"
     }
   ],
   "key_features": [

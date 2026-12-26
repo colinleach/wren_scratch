@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A class can inherit the methods of another one, add its own, and override those that should behave differently."
+}

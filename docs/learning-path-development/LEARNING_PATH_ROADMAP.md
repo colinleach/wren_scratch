@@ -195,7 +195,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Camp Badges* (`camp-badges`, existing story, from `sather/camp-badges`): number the badges of a camp, whose name is still a secret
 - **Note**: the shared state lasts from test to test, so each test must call `reset`
 
-### `inheritance`
+### `inheritance` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: `class A is B`; `super` in constructors and methods; overriding, also of `toString`; fields staying private to their class; one parent only, and `Object` at the top; static methods not being inherited; which built-in classes cannot be extended
