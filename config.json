@@ -312,6 +312,20 @@
           "maps"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ordering-ordeal",
+        "name": "Ordering Ordeal",
+        "uuid": "72e93c99-1c15-4d4b-bddb-829951879c32",
+        "difficulty": 5,
+        "concepts": [
+          "sorting"
+        ],
+        "prerequisites": [
+          "sequences",
+          "code-points"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1432,6 +1446,11 @@
       "uuid": "78d10fc5-c1c1-4ab2-9e8c-1693ad9bf5d5",
       "slug": "reduce",
       "name": "Reduce"
+    },
+    {
+      "uuid": "a5a3d566-ab2f-4cbe-a02d-888c55c09a86",
+      "slug": "sorting",
+      "name": "Sorting"
     }
   ],
   "key_features": [

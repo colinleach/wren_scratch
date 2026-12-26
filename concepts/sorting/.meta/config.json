@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "The method \"sort\" puts a list in order. With a function that compares two items, it can be any order."
+}

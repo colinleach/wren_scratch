@@ -168,9 +168,9 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `reduce` with and without a first value; the error for an empty sequence; results of another type, such as a string, a list or a map; when a loop reads better
 - **Concept Exercise**: *Librarian's Ledger* (`librarians-ledger`, existing story, from `../ocaml_scratch/exercises/concept/librarians-ledger`): sum up a library's records
 
-### `sorting`
+### `sorting` ✅
 
-- **Prerequisites**: `functions`
+- **Prerequisites**: `sequences`, `code-points`
 - **Teaches**: `sort()`, which changes the list and returns it; `sort` with a comparison, and that it must be a strict one; copying a list first; sorting by a key; that strings need a comparison of their own
 - **Concept Exercise**: *Ordering Ordeal* (`ordering-ordeal`, existing story, from `julia/ordering-ordeal`): put orders for turtle quilts in order
 - **Note**: no change of case, and no sorting by name with `<`

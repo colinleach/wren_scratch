@@ -85,7 +85,9 @@ sequences -->|reduce| reduce["librarians-ledger"]
 maps -->|reduce| reduce["librarians-ledger"]
 style reduce fill:#0f0
 
-functions -->|sorting| sorting["ordering-ordeal"]
+sequences -->|sorting| sorting["ordering-ordeal"]
+code-points -->|sorting| sorting["ordering-ordeal"]
+style sorting fill:#0f0
 
 functions -->|errors| errors["factory-sensors"]
 
