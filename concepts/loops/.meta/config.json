@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A \"for\" loop works through the items of a list, a range or a string. A \"while\" loop repeats as long as a condition is true."
+}

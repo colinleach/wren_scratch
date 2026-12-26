@@ -113,15 +113,15 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Log Levels* (`log-levels`, existing story, from `julia/log-levels`): the message and level of a log line
 - **Note**: leave out the change to lower case
 
-### `loops`
+### `loops` ✅
 
-- **Prerequisites**: `ranges`
+- **Prerequisites**: `ranges`, `null`
 - **Teaches**: `for` over a range, a list or a string; `while`; `break` and `continue`; assigning to a variable to add things up; changing the items of a list by index; block scope
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `javascript/bird-watcher`): totals, weeks and corrections of a bird count
 
 ### `maps`
 
-- **Prerequisites**: `loops`, `null`
+- **Prerequisites**: `loops`
 - **Teaches**: map literals; `[key]`, with `null` for a missing one; adding and changing; `containsKey`, `remove` and `count`; `for` over entries with `key` and `value`; `keys` and `values`; which values can be keys; that the order is not to be relied on
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`): units of measure, and items on a customer's bill
 
@@ -152,7 +152,7 @@ The user accepted the order of the concepts on 2026-12-26.
 
 ### `closures`
 
-- **Prerequisites**: `functions`, `null`
+- **Prerequisites**: `functions`
 - **Teaches**: functions that use the variables around them; returning a function; state that lasts between calls; each call making its own variables; using `this` and fields in a block
 - **Concept Exercise**: *Coordinate Transformation* (`coordinate-transformation`, existing story, from `javascript/coordinate-transformation`): translate, scale, compose and remember
 
@@ -177,7 +177,7 @@ The user accepted the order of the concepts on 2026-12-26.
 
 ### `errors`
 
-- **Prerequisites**: `functions`, `null`
+- **Prerequisites**: `functions`
 - **Teaches**: `Fiber.abort` with a message; errors that Wren raises; `Fiber.new { ... }.try()` and `error`; telling a result from an error; passing an error on; no kinds of errors, only values
 - **Concept Exercise**: *Factory Sensors* (`factory-sensors`, existing story, from `julia/factory-sensors`): check the readings of a machine, and react to what goes wrong
 - **Note**: a fiber is only a way to catch errors here; `yield` waits for `fibers`

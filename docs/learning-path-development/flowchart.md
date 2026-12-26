@@ -55,9 +55,10 @@ ranges -->|string-methods| string-methods["log-levels"]
 style string-methods fill:#0f0
 
 ranges -->|loops| loops["bird-watcher"]
+null -->|loops| loops["bird-watcher"]
+style loops fill:#0f0
 
 loops -->|maps| maps["gross-store"]
-null -->|maps| maps["gross-store"]
 
 loops -->|recursion| recursion["pipers-pie"]
 
@@ -69,7 +70,6 @@ ranges -->|randomness| randomness["captains-log"]
 loops -->|functions| functions["secret-agent"]
 
 functions -->|closures| closures["coordinate-transformation"]
-null -->|closures| closures["coordinate-transformation"]
 
 functions -->|sequences| sequences["cheese-club"]
 
@@ -79,7 +79,6 @@ maps -->|reduce| reduce["librarians-ledger"]
 functions -->|sorting| sorting["ordering-ordeal"]
 
 functions -->|errors| errors["factory-sensors"]
-null -->|errors| errors["factory-sensors"]
 
 classes -->|getters-setters| getters-setters["weighing-machine"]
 errors -->|getters-setters| getters-setters["weighing-machine"]

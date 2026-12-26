@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wren.io/control-flow.html#while-statements",
+    "description": "While statements, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/control-flow.html#for-statements",
+    "description": "For statements, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/variables.html#scope",
+    "description": "The scope of variables, in the Wren guide"
+  }
+]

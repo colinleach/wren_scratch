@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "bird-watcher.wren"
+    ],
+    "test": [
+      "bird-watcher.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "javascript/bird-watcher"
+  ],
+  "blurb": "Learn about loops by counting the birds that visit your garden."
+}

@@ -191,6 +191,20 @@
           "ranges"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "9cab7598-f9b8-4d11-bd42-7c343df553ed",
+        "difficulty": 3,
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "ranges",
+          "null"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1266,6 +1280,11 @@
       "uuid": "eb57b564-415a-4ed4-a71d-928531d6842c",
       "slug": "string-methods",
       "name": "String Methods"
+    },
+    {
+      "uuid": "e4f43dea-f0ee-46e1-8423-b25265150e76",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [
