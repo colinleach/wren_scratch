@@ -35,6 +35,7 @@ style strings fill:#0f0
 
 conditionals -->|null| null["name-badges"]
 strings -->|null| null["name-badges"]
+style null fill:#0f0
 
 null -->|classes| classes["need-for-speed"]
 

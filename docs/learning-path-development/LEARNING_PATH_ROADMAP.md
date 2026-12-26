@@ -74,7 +74,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `../rust_scratch/exercises/concept/party-robot`): greet guests and tell them where they sit
 - **Note**: Wren cannot format numbers to a width or a number of decimals, so leave that part of the story out
 
-### `null`
+### `null` ✅
 
 - **Prerequisites**: `conditionals`, `strings`
 - **Teaches**: `null` for a missing value; a longer body without `return` giving `null`; comparing with `null`; only `false` and `null` being false; `||` for a default; the error for calling a method on `null`

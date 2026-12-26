@@ -110,6 +110,20 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "name-badges",
+        "name": "Name Badges",
+        "uuid": "a5249578-a98c-4dfb-8003-772d77992922",
+        "difficulty": 2,
+        "concepts": [
+          "null"
+        ],
+        "prerequisites": [
+          "conditionals",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1155,6 +1169,11 @@
       "uuid": "78650879-7335-4807-b68a-8a33b8c34a52",
       "slug": "strings",
       "name": "Strings"
+    },
+    {
+      "uuid": "7535d922-b4a4-40d7-911f-d09250c096aa",
+      "slug": "null",
+      "name": "Null"
     }
   ],
   "key_features": [

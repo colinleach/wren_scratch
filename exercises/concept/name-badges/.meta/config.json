@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "name-badges.wren"
+    ],
+    "test": [
+      "name-badges.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "julia/name-badges"
+  ],
+  "blurb": "Learn about null by making name badges for the employees of a factory."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "The value \"null\" stands for something that is missing. Only \"null\" and \"false\" count as false in a condition."
+}
