@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "chess-game.wren"
+    ],
+    "test": [
+      "chess-game.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "ruby/chess-game"
+  ],
+  "blurb": "Learn about ranges by writing the first parts of a chess game."
+}

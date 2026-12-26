@@ -150,6 +150,34 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lillys-lasagna-leftovers",
+        "name": "Lilly's Lasagna Leftovers",
+        "uuid": "a6fb9a48-cc8a-4262-a930-fdfefb4c0324",
+        "difficulty": 2,
+        "concepts": [
+          "overloading"
+        ],
+        "prerequisites": [
+          "lists",
+          "strings"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "chess-game",
+        "name": "Chess Game",
+        "uuid": "188ff3e6-c79d-436f-be13-b0a529530e3d",
+        "difficulty": 3,
+        "concepts": [
+          "ranges"
+        ],
+        "prerequisites": [
+          "lists",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1210,6 +1238,16 @@
       "uuid": "e620500b-1d77-4391-ba8c-4cb23cb45e03",
       "slug": "lists",
       "name": "Lists"
+    },
+    {
+      "uuid": "b13e1918-57c8-4aee-b8f4-a8012e4d5b03",
+      "slug": "overloading",
+      "name": "Overloading"
+    },
+    {
+      "uuid": "a4cbdbea-1a48-4ed0-a5e6-2cd13a54f79c",
+      "slug": "ranges",
+      "name": "Ranges"
     }
   ],
   "key_features": [

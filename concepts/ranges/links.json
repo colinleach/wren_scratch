@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wren.io/values.html#ranges",
+    "description": "Ranges, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/range.html",
+    "description": "The Range class"
+  },
+  {
+    "url": "https://wren.io/lists.html#slices-and-ranges",
+    "description": "Slices and ranges of lists, in the Wren guide"
+  }
+]

@@ -71,7 +71,7 @@ FEATURES = {
     "operator-overloading": r"^\s*(?:[-+*/%<>~!&|^]|[<>=!]=|\.\.\.?) ?(?:\(\w+\) ?)?\{|^\s*\[\w[\w, ]*\] ?(?:=|\{)",
     "functions": r"\bFn\b|\.call\(",
     "closures": r"[)\w] ?\{ ?\|",
-    "sequences": r"\.(?:map|where|each|any|all|toList|take|skip)\b",
+    "sequences": r"\.(?:map|where|each|any|all|take|skip)\b",
     "custom-sequences": r"\biterat(?:e|orValue)\(|\bis Sequence\b",
     "fibers": r"\bFiber\.yield\b",
     "reduce": r"\.reduce\b",
@@ -79,7 +79,7 @@ FEATURES = {
     "string-methods": r"\.(?:startsWith|endsWith|replace|split|trim|trimStart|trimEnd)\b",
     "code-points": r"\.(?:codePoints|bytes|fromCodePoint|fromByte)\b",
     "errors": r"\bFiber\.abort\b|\.try\(",
-    "type-checks": r"^(?!\s*class\b).*\bis \w|\.type\b",
+    "type-checking": r"^(?!\s*class\b).*\bis \w|\.type\b",
     "randomness": r"\bRandom\b",
 }
 

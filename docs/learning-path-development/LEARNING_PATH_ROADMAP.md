@@ -93,13 +93,13 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: list literals; `[i]`, also with a negative index, and the error for one out of bounds; changing an item; `add`, `insert`, `removeAt`, `remove`, `count`, `isEmpty`, `contains` and `indexOf`; `+` and `*`; `List.filled`; lists being shared, not copied; `==` comparing identity
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `julia/elyses-enchantments`): take, swap, insert and remove cards
 
-### `overloading`
+### `overloading` ✅
 
-- **Prerequisites**: `lists`
+- **Prerequisites**: `lists`, `strings`
 - **Teaches**: signatures; methods with one name and different numbers of parameters; `name` against `name()`; one version calling another to give a default argument; that types play no part
 - **Concept Exercise**: *Lilly's Lasagna Leftovers* (`lillys-lasagna-leftovers`, existing story, from `../d_scratch/exercises/concept/lillys-lasagna-leftovers`): cooking times and amounts, with and without the optional arguments
 
-### `ranges`
+### `ranges` ✅
 
 - **Prerequisites**: `lists`, `strings`
 - **Teaches**: `..` and `...`; `from`, `to`, `min`, `max` and `isInclusive`; ranges that go down; `contains` and `toList`; taking part of a list or a string with a range, also to `-1`

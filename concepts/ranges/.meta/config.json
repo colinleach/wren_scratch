@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A range such as \"1..8\" stands for a row of numbers. It can also take a part out of a list or a string."
+}

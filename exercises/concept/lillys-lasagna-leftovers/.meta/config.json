@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "lillys-lasagna-leftovers.wren"
+    ],
+    "test": [
+      "lillys-lasagna-leftovers.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "common-lisp/lillys-lasagna-leftovers"
+  ],
+  "blurb": "Learn about overloading by helping Lilly to share the leftovers of a lasagna."
+}

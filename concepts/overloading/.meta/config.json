@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Methods with the same name but a different number of parameters are different methods. This is how Wren has optional arguments."
+}

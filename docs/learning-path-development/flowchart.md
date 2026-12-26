@@ -44,9 +44,12 @@ conditionals -->|lists| lists["elyses-enchantments"]
 style lists fill:#0f0
 
 lists -->|overloading| overloading["lillys-lasagna-leftovers"]
+strings -->|overloading| overloading["lillys-lasagna-leftovers"]
+style overloading fill:#0f0
 
 lists -->|ranges| ranges["chess-game"]
 strings -->|ranges| ranges["chess-game"]
+style ranges fill:#0f0
 
 ranges -->|string-methods| string-methods["log-levels"]
 

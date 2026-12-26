@@ -37,6 +37,10 @@ from wren_runner import describe, failed, run_tests  # noqa: E402
 
 EXERCISES = Path("exercises/concept")
 STUB = "Remove this statement"
+# exercise: why the tests may find that its stub lacks a method
+INCOMPLETE_STUBS = {
+    "lillys-lasagna-leftovers": "the student adds the shorter versions of each method, with their signatures",
+}
 TEST = re.compile(r"^\s*(do|skip)\.(\w+)\(\"(.*)\"\) ?\{", re.MULTILINE)
 
 
@@ -57,8 +61,9 @@ def check_stub(exercise):
     result = run_tests(exercise)
     if result["status"] != "fail":
         return [f"the stub does not load and fail:\n{describe(result)}"]
+    expected = [STUB] + (["does not implement"] if exercise.name in INCOMPLETE_STUBS else [])
     return [f"the stub does not reach its Fiber.abort in: {test['name']}" for test in result["tests"]
-            if STUB not in (test.get("message") or "")]
+            if not any(text in (test.get("message") or "") for text in expected)]
 
 
 def check_text(exercise):
