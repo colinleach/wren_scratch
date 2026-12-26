@@ -67,7 +67,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `==`, `!=`, `<`, `<=`, `>` and `>=`; `if`, `else if` and `else`, and where the line breaks go; early `return`; the conditional operator `?:`
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): success rates and production by speed
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: string literals and escapes, with `\%`; raw strings; interpolation with `%(...)`; `+` and `*`; `toString`; `count`; that `+` does not convert numbers

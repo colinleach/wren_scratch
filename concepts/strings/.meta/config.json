@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Strings are pieces of text. Interpolation, \"%(...)\", puts values into them."
+}

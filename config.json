@@ -97,6 +97,19 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "f9db6c3e-fa3f-49a2-8149-1ad5f30b2f9d",
+        "difficulty": 2,
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1137,6 +1150,11 @@
       "uuid": "a756463e-aff1-4275-be15-0ee1e390bfe1",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "78650879-7335-4807-b68a-8a33b8c34a52",
+      "slug": "strings",
+      "name": "Strings"
     }
   ],
   "key_features": [

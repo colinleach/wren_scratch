@@ -31,6 +31,7 @@ numbers -->|conditionals| conditionals["cars-assemble"]
 style conditionals fill:#0f0
 
 numbers -->|strings| strings["party-robot"]
+style strings fill:#0f0
 
 conditionals -->|null| null["name-badges"]
 strings -->|null| null["name-badges"]
