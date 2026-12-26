@@ -65,6 +65,7 @@ System.print("One\nTwo")
 ```
 
 `System.print` shows a value on the screen.
+You will see it when you run code on your own computer, but the Exercism website does not show it.
 
 ## Length
 

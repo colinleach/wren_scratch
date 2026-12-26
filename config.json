@@ -1591,7 +1591,7 @@
     },
     {
       "title": "Fast",
-      "content": "A single-pass compiler, tight byte-code, and compact objects keeps Wren fast on it's feet.",
+      "content": "A single-pass compiler, tight byte-code, and compact objects keeps Wren fast on its feet.",
       "icon": "fast"
     },
     {

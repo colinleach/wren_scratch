@@ -89,11 +89,10 @@ means that the open terminals don't know that a new program was installed.
 > ```bash
 > export PATH=/path/to/your/wrenc/:$PATH
 > ```
-> **No idea if any of this is correct.**
+>
 > On Windows open the start menu and search for "environment variables". You'll
-> need to edit the `PATH` entry and _add_ the path to the `wrenc` binaries here.
-> Usually these are found at `C:\Program Files\nodejs`. If you browse here with
-> your `File Explorer`, you should find `node.exe`, `npm.bat` and `npx.bat`.
+> need to edit the `PATH` entry and _add_ the path to the `wrenc` binary here.
+> This is the folder in which you put `wrenc` after unzipping the download.
 >
 > Close any open terminals and open a new one.
 

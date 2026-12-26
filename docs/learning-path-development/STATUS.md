@@ -8,10 +8,11 @@ It was started on 2026-12-26.
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `scripts/`, adapted from the Rust fork.
 - `LEARNING_PATH_ROADMAP.md` plans 30 concepts with an exercise, and one that is docs only; `flowchart.md` is generated from it.
-- All 31 concepts are written, 30 of them with an exercise, and `config.json` has them all, with status `wip`.
+- All 31 concepts are written, 30 of them with an exercise, and `config.json` has them all, the exercises with status `wip`.
   They have been checked with the scripts, and read through once by Claude while writing them, but not by a person.
   The skill `review-syllabus` has reviewed all of them, in two rounds (2026-12-26), and all its findings were applied; `syllabus-review.md` has the details.
-  The structure of the syllabus as a whole, and its readiness for a launch, have not been reviewed in this way.
+  Its structure and readiness for a launch were reviewed on the same day.
+  The lessons were found ready for a `beta`, but not the configuration of the track: see "Deferred work".
 
 ## Decisions
 
@@ -35,3 +36,9 @@ These were made by Claude on 2026-12-26, while adapting the skills, and are open
 - **The test runner** gives no `task_id`, so the website cannot group tests by task.
   It will need to be changed later to handle tasks, in `exercism/wren-test-runner`; then look again at the names of the tests.
 - `status.concept_exercises` in `config.json` is `false`, and new exercises should be `wip`, until the syllabus is ready.
+- **The concepts have no `status`** in `config.json`, which Exercism counts as `active`.
+  The user decided on 2026-12-26 not to add `wip` for now; look at this again before any merge upstream.
+- **Practice exercises**: all 122 have empty `practices` and `prerequisites`, which must be filled in before a launch.
+- **At a launch**: set `status.concept_exercises` to `true` and the exercises to `beta`, and mention the syllabus in `docs/LEARNING.md`.
+- **A trial by a person** who does not know Wren, of the first ten or so exercises, would be useful before a launch.
+- **`modules`** has no exercise, so the website may never show its `about.md`; ask Exercism how it treats such concepts.

@@ -47,6 +47,8 @@ days[1..3] // => [Tue, Wed, Thu]
 days[0...2] // => [Mon, Tue]
 ```
 
+Wren shows the strings in a list without quotes.
+
 `list[0...n]` gives the first `n` items, even if `n` is 0, as long as the list has that many.
 
 Negative numbers count from the end, so `-1` is the last item:

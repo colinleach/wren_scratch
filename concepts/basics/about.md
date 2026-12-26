@@ -252,6 +252,7 @@ The message is then `Expect variable name`.
 
 Your solution goes in a file such as `lasagna.wren`, and the tests are in `lasagna.spec.wren`.
 The tests ask for your class by its name, so do not change the names in the file.
+The [Modules concept][concept-modules] explains the `import` at the top of the tests.
 You may add other methods to the class.
 
 On the Exercism website, all the tests are run.
@@ -277,6 +278,7 @@ Fix the first error first, since the others are often caused by it.
 
 [concept-classes]: https://exercism.org/tracks/wren/concepts/classes
 [concept-errors]: https://exercism.org/tracks/wren/concepts/errors
+[concept-modules]: https://exercism.org/tracks/wren/concepts/modules
 [concept-null]: https://exercism.org/tracks/wren/concepts/null
 [concept-numbers]: https://exercism.org/tracks/wren/concepts/numbers
 [concept-overloading]: https://exercism.org/tracks/wren/concepts/overloading

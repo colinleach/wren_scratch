@@ -149,6 +149,7 @@ Nor can they be called on an instance, or the other way round.
 Inside a method, [`this`][ref-guide-this] is the object that the method was called on.
 It is rarely needed, because a lowercase name that is not a parameter or a variable of the method itself is looked up on `this` anyway: `hours` in `energy` is short for `this.hours`.
 So a method cannot use a variable at the top level of the file, unless the name of the variable starts with a capital letter.
+The [Modules concept][concept-modules] shows how to use a class or a variable from another file.
 
 It is needed to pass the object itself on, or to return it.
 A method that returns `this` can be followed by another call:
@@ -214,6 +215,7 @@ Player.new("Ada") // => Player Ada
 ```
 
 [concept-getters-setters]: https://exercism.org/tracks/wren/concepts/getters-setters
+[concept-modules]: https://exercism.org/tracks/wren/concepts/modules
 [concept-operator-overloading]: https://exercism.org/tracks/wren/concepts/operator-overloading
 [ref-guide-classes]: https://wren.io/classes.html
 [ref-guide-constructors]: https://wren.io/classes.html#constructors

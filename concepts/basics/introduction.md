@@ -2,7 +2,7 @@
 
 Wren is a small language in which code is organized into classes.
 
-In this syllabus, `// => ` after a line of code shows its value.
+In this syllabus, `// => ` after a line of code shows its value, and `// Error: ` shows a part of the error message.
 
 ## Classes and static methods
 

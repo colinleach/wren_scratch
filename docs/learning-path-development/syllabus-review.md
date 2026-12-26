@@ -2,6 +2,7 @@
 
 The syllabus was reviewed in two rounds.
 The first, on batches 1 and 4, comes first; the second, on batches 2, 3 and 5, starts at "Second round" below.
+A review of the structure and the readiness for a launch followed, and is at the end, under "Structure review".
 
 ## Method
 
@@ -441,3 +442,89 @@ These were made by Claude, where a finding left more than one way:
 - **`recycling-robot`**: the instructions say that no string holds a number that is too large; the exemplar does not catch that error.
 - **`lucas-numbers`**: the parameter is called `iterator` in both classes of the stub, not only in `LucasNumbers`.
 - **`plane-tickets`**: a new test calls `seats(0)`.
+
+## Structure review
+
+- **Date and commit**: 2026-12-26, at `875ca8f`, with a clean working tree.
+- **Scope**: the order of the concepts, `modules`, the track files, consistency, difficulty and readiness.
+- **Method**: one new reviewer, who read all the introductions, instructions, stubs and exemplars, and parts of the other files, but solved no exercises.
+  They saw `STATUS.md` before reading the rule against it, so they were not quite free of the maintainers' view.
+- **Result**: 22 findings, and none dropped: 2 Must Fix, 14 Suggestions and 6 Nits.
+
+**The lessons are ready for a `beta`, but the configuration of the track is not.**
+The order is sensible, functions and block arguments come before everything that needs them, and the difficulty rises steadily.
+
+### Must Fix in the structure
+
+| When | Problem | Fix | Confirmed by |
+| ---- | ------- | --- | ------------ |
+| Before any merge upstream | None of the 31 concepts has a `status`, which then counts as `active`, so they would be announced while their exercises are still `wip`. `STATUS.md` says wrongly that they are `wip`. | Add `"status": "wip"` to each, and correct `STATUS.md`. | `config.json`, and Exercism's page about it. The clones of Rust, Python and Julia leave it out as well, so it matters only while a syllabus is unfinished. |
+| Before a launch | All 122 practice exercises have empty `practices` and `prerequisites`, so no concept has practice exercises, and none is unlocked by a concept. | Fill them in; the reviewer names 3 to 8 exercises for each concept as Exercism's advice. | `config.json`. The advice was not checked. |
+
+### Order
+
+- **Suggestion**, `concepts/ranges/introduction.md`, "Part of a list": `days[1..3] // => [Tue, Wed, Thu]` is the first printed list of strings; say that the quotes are left out.
+- **Suggestion**, `concepts/strings/introduction.md:67`: say that the website does not show what `System.print` prints; only `basics/about.md` does.
+- **Nit**, `concepts/basics/introduction.md:5`: explain `// Error: ` as well as `// => `.
+- **Nit**: no introduction up to `party-robot` shows how to continue a long expression on the next line, but the hint of its task 4 does.
+
+### The concept without an exercise
+
+- **Suggestion**: only `concepts/randomness/about.md` links to `modules` (confirmed); link it from the `about.md` of `basics` and `classes` too.
+- **Suggestion**: the website shows `about.md` only after the exercise is done, so students may never see that of `modules`.
+  How it treats a concept without an exercise is not known; ask Exercism.
+
+### Track files
+
+The five below are the same as upstream, or come from there, so they could be fixed here or there.
+
+- **Suggestion**, `exercises/shared/.docs/tests.md`: it does not mention `skip.test`, so a student who works locally sees "10 skipped, 1 passed", and can think that all is well.
+- **Suggestion**, `docs/TESTS.md`: it leaves out `wrenc package.wren install`.
+- **Suggestion**, `docs/LEARNING.md`: at the launch, mention the syllabus.
+- **Suggestion**, `docs/INSTALLATION.md`: remove "No idea if any of this is correct" and the text about Node.
+- **Nit**, `docs/INSTALLATION.md`: the version is shown in another form than `wrenc` prints here.
+- **Nit**, `config.json`, `key_features`: "on it's feet" should be "on its feet" (confirmed).
+
+### Consistency
+
+- **Suggestion**: the stubs say "implement this function", but `functions` teaches that methods are not functions.
+  This is on purpose, to match the practice exercises (see `STATUS.md`).
+- **Suggestion**, `weighing-machine/.meta/exemplar.wren:26`: `+ 0 // turns -0 into 0` was added in the first round, for a Nit, but nothing asks for it.
+  Remove it.
+- **Nit**: the website may not highlight blocks marked `wren-ignore`; look at a rendered page.
+- **Nit**: "static method" becomes "method" after `lasagna`, which is clear up to `classes`.
+
+### Difficulty
+
+- **Suggestion**: no exercise needs to move.
+  `elyses-enchantments`, `recycling-robot` and `camp-badges` are easy for their place, and `pipers-pie`, task 4 of `ordering-ordeal` and task 4 of `coordinate-transformation` are hard.
+  If one is changed, `recycling-robot` could have a harder last task.
+
+### Readiness
+
+- **At the launch**: set `status.concept_exercises` to `true`, and the exercises to `beta`.
+- **Suggestion**: nine icons are missing, as `STATUS.md` lists; the requests are public issues.
+- **Suggestion**: the test runner gives no `task_id` and no `test_code`, which does not block a launch.
+- **Suggestion**: let a person who does not know Wren try the first ten or so exercises.
+
+### Checks of the structure review
+
+`bin/configlet lint` and `bin/configlet generate` passed.
+`check_prerequisites.py`, `check_links.py` (102 links), `check_concept_exercise.py` (30 exercises) and `check_concept_docs.py` (805 results) found no problems.
+None of them notices a missing `status`.
+
+### Decisions of the structure review
+
+On 2026-12-26, the user decided to apply these, and they have been applied:
+
+- the wording in the introductions of `basics`, `strings` and `ranges`;
+- links to `modules` from the `about.md` of `basics` and `classes`;
+- the exemplar of `weighing-machine`, without `+ 0`, which undoes a fix of the first round;
+- `skip.test` in `exercises/shared/.docs/tests.md`;
+- the inherited pages `docs/TESTS.md` and `docs/INSTALLATION.md`, and "its feet" in `config.json`, fixed here and not upstream;
+- `STATUS.md`, which now says that only the exercises are `wip`.
+
+**Not applied, by the user's decision**: a `status` for the concepts.
+
+The other findings were left for later.
+`STATUS.md` lists the main ones under "Deferred work".

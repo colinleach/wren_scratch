@@ -1,5 +1,11 @@
 # Tests
 
+Install the test library first, once for each exercise, by running this command inside the exercise folder:
+
+```bash
+$ wrenc package.wren install
+```
+
 Execute the tests with:
 
 ```bash
