@@ -35,7 +35,11 @@ With a loop, a fiber can make a whole series of values, each one only when it is
 class Numbers {
   static squares(count) {
     return Fiber.new {
-      for (n in 1..count) Fiber.yield(n * n)
+      var n = 1
+      while (n <= count) {
+        Fiber.yield(n * n)
+        n = n + 1
+      }
     }
   }
 }
@@ -49,6 +53,9 @@ squares.call() // => 9
 A fiber that is used like this is often called a *generator*.
 
 It may even contain `while (true)`, since it only runs as far as the next `yield`.
+
+`Fiber.yield` must be inside the block of `Fiber.new`.
+Outside one, it pauses the program itself, and the tests give no results, but only the message `Null does not implement 'error'.`
 
 ### The end of a fiber
 
@@ -68,17 +75,14 @@ It does not know yet that nothing more will follow, so `isDone` is `false` until
 To go through all the values, call the fiber first, and then check whether it is finished:
 
 ```wren
-var letters = Fiber.new {
-  for (letter in "abc") Fiber.yield(letter)
-}
-
-var result = []
+var numbers = Numbers.squares(3)
+var sum = 0
 while (true) {
-  var letter = letters.call()
-  if (letters.isDone) break
-  result.add(letter)
+  var number = numbers.call()
+  if (numbers.isDone) break
+  sum = sum + number
 }
-result // => [a, b, c]
+sum // => 14
 ```
 
 A fiber can be used only once.

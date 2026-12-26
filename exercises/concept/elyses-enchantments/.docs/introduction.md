@@ -48,11 +48,11 @@ scores // => [12, 8, 9]
 
 These methods add and remove items:
 
-| Method               | Effect                                            |
-| -------------------- | ------------------------------------------------- |
-| `add(item)`          | adds an item at the end                           |
+| Method                | Effect                                            |
+| --------------------- | ------------------------------------------------- |
+| `add(item)`           | adds an item at the end                           |
 | `insert(index, item)` | adds an item at that index, and moves the rest up |
-| `removeAt(index)`    | removes the item at that index                    |
+| `removeAt(index)`     | removes the item at that index                    |
 
 ```wren
 var queue = [5, 6]

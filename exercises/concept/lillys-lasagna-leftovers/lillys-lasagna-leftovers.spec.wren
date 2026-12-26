@@ -46,7 +46,7 @@ Testie.test("Lilly's Lasagna Leftovers") { |do, skip|
     Expect.value(LasagnaLeftovers.splitLeftovers(20, 0, 0)).toEqual(20)
   }
 
-  skip.test("task 3: only the human containers") {
+  skip.test("task 3: the usual number of alien containers") {
     Expect.value(LasagnaLeftovers.splitLeftovers(20, 5)).toEqual(5)
   }
 

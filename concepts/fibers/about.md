@@ -53,7 +53,8 @@ The loop has no end, but the fiber only runs as far as the next `yield`.
 
 A method that contains `Fiber.new` returns the fiber at once.
 A common mistake is to write `Fiber.yield` straight into the method, without a fiber of its own.
-That pauses the whole program, or the test, which then just ends.
+That pauses the whole program, which then just ends.
+In the tests of an exercise, all the results are lost, and there is only the message `Null does not implement 'error'.`
 
 ## The end of a fiber
 
@@ -87,7 +88,10 @@ class Collect {
   }
 }
 
-Collect.all(Fiber.new { "abc".each {|letter| Fiber.yield(letter) } }) // => [a, b, c]
+var abc = Fiber.new {
+  for (letter in "abc") Fiber.yield(letter)
+}
+Collect.all(abc) // => [a, b, c]
 ```
 
 A fiber can be used only once.
@@ -166,7 +170,7 @@ It is meant for programs that decide for themselves which fiber runs next, and i
 ## When to use a fiber
 
 Use a fiber when values are made step by step, and it would be hard to keep track of where you are, for example in loops inside loops.
-If the values should work with `for`, `map` and the others, write a class that extends `Sequence`.
+If the values should work with `for`, `map` and the others, write a class that extends `Sequence`, as the [Custom Sequences concept][concept-custom-sequences] shows.
 If you need all the values anyway, a list is simpler.
 
 [concept-custom-sequences]: https://exercism.org/tracks/wren/concepts/custom-sequences

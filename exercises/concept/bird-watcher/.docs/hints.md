@@ -19,6 +19,8 @@
 
 - As soon as you find such a day, you know the answer, and can leave the method.
 - You only know that there is none when the loop is over.
+- Lists also have the method `contains`, which does this without a loop of your own.
+  That is fine too, but leaving a loop early is worth practising.
 
 ## 4. Fix a counting mistake
 

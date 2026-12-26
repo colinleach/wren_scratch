@@ -101,6 +101,7 @@ This makes finding a position fast, but it has traps for text that is not ASCII:
 - A position in the middle of a character gives a string with a broken character.
 - `text[0...n]` is not always the first `n` characters.
 - `text[text.count - 1]` is not always the last one.
+- `text.codePoints[i]` counts bytes too, and gives `-1` in the middle of a character.
 
 Positions from `indexOf` are always safe to use in a range.
 To work with positions of characters, make a list first:

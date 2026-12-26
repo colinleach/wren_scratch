@@ -4,6 +4,7 @@
 
 - The [Inheritance concept][concept-inheritance] shows how one class is based on another.
 - If a test finds "instance of Warrior", the class does not inherit from `Character` yet.
+  The same goes if the test "a warrior is a character" fails: look at the first line of the class.
 - The Wren guide has a section about [inheritance][ref-guide-inheritance].
 
 ## 1. Describe a character

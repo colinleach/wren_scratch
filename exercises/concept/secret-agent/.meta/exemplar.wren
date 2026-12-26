@@ -23,6 +23,8 @@ class SecretAgent {
   }
 
   static repeat(times, action) {
-    for (i in 0...times) action.call()
+    for (i in 0...times) {
+      action.call()
+    }
   }
 }

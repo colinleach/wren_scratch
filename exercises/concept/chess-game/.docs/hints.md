@@ -28,6 +28,7 @@
 
 ## 5. List the ranks as a player sees them
 
+- The [Strings concept][concept-strings] shows how to compare two strings.
 - A range can go down as well as up.
 - The result has to be a list, not a range.
 - If you call a method on a range, put the range in parentheses.
@@ -39,6 +40,7 @@
 - For 0 moves, the range must be empty, so think about the number of dots.
 
 [concept-ranges]: https://exercism.org/tracks/wren/concepts/ranges
+[concept-strings]: https://exercism.org/tracks/wren/concepts/strings
 [ref-core-range]: https://wren.io/modules/core/range.html
 [ref-guide-ranges]: https://wren.io/values.html#ranges
 [ref-guide-slices]: https://wren.io/lists.html#slices-and-ranges

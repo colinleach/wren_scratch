@@ -6,7 +6,7 @@ Behind each character there is a number, its *code point*, which comes from the 
 ## From characters to code points
 
 The getter `codePoints` of a string gives the numbers, in order.
-An index picks one of them, and `toList` makes a list of them all:
+The index 0 gives the first of them, and `toList` makes a list of them all:
 
 ```wren
 "A".codePoints[0] // => 65
@@ -32,12 +32,12 @@ The letters `a` to `z` have code points that follow each other, and so have `A` 
 class Letters {
   static code(char) { char.codePoints[0] }
 
-  static isFirstHalf(char) { code(char) >= code("a") && code(char) <= code("m") }
+  static isBefore(char, other) { code(char) < code(other) }
 }
 
-Letters.isFirstHalf("f") // => true
-Letters.isFirstHalf("t") // => false
-Letters.isFirstHalf("F") // => false
+Letters.isBefore("f", "t") // => true
+Letters.isBefore("t", "f") // => false
+Letters.isBefore("Z", "a") // => true
 ```
 
 There is no need to know the numbers by heart: `code("a")` is easier to read than `97`.

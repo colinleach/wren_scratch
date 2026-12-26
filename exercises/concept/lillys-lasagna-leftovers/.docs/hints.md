@@ -13,7 +13,8 @@
 ## 2. Allow changing the time in the oven
 
 - The [Conditionals concept][concept-conditionals] shows how to choose between several cases.
-- Every style needs its own `return`.
+- The [Strings concept][concept-strings] shows how to compare two strings.
+- Every style needs its own `return`, but the last one does not need a condition.
 - The shorter version has empty parentheses.
 
 ## 3. Split the leftovers
@@ -34,4 +35,5 @@
 [concept-lists]: https://exercism.org/tracks/wren/concepts/lists
 [concept-numbers]: https://exercism.org/tracks/wren/concepts/numbers
 [concept-overloading]: https://exercism.org/tracks/wren/concepts/overloading
+[concept-strings]: https://exercism.org/tracks/wren/concepts/strings
 [ref-guide-signature]: https://wren.io/method-calls.html#signature

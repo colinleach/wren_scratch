@@ -26,7 +26,7 @@ CaptainsLog.randomPlanetClass() // => K
 ## 2. Invent a registry number
 
 When the _Enterprise_ meets another starship, Mary has to write down its registry number.
-It starts with `NCC-`, followed by a number from 1000 to 9999.
+It starts with `NCC-`, followed by a number from 1000 to 9999, both included.
 
 Complete the method `randomShipRegistryNumber()`, which returns a random registry number.
 

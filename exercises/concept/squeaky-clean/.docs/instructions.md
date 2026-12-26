@@ -41,14 +41,14 @@ SqueakyClean.toLower("?") // => ?
 Complete the method `transform(char)`.
 It returns the text that takes the place of the character:
 
-| Character                           | Result                                     |
-| ----------------------------------- | ------------------------------------------ |
-| a hyphen, `-`                       | an underscore, `_`                         |
-| whitespace, such as a space or a tab | an empty string                           |
-| a digit                             | an empty string                            |
-| an English capital letter           | a hyphen, followed by the small letter     |
-| a small Greek letter                | a question mark, `?`                       |
-| anything else                       | the same character                         |
+| Character                            | Result                                 |
+| ------------------------------------ | -------------------------------------- |
+| a hyphen, `-`                        | an underscore, `_`                     |
+| whitespace, such as a space or a tab | an empty string                        |
+| a digit                              | an empty string                        |
+| an English capital letter            | a hyphen, followed by the small letter |
+| a small Greek letter                 | a question mark, `?`                   |
+| anything else                        | the same character                     |
 
 ```wren
 SqueakyClean.transform("-") // => _

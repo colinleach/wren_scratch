@@ -147,7 +147,8 @@ Nor can they be called on an instance, or the other way round.
 ## This
 
 Inside a method, [`this`][ref-guide-this] is the object that the method was called on.
-It is rarely needed, because a lowercase name that is not a variable is looked up on `this` anyway: `hours` in `energy` is short for `this.hours`.
+It is rarely needed, because a lowercase name that is not a parameter or a variable of the method itself is looked up on `this` anyway: `hours` in `energy` is short for `this.hours`.
+So a method cannot use a variable at the top level of the file, unless the name of the variable starts with a capital letter.
 
 It is needed to pass the object itself on, or to return it.
 A method that returns `this` can be followed by another call:

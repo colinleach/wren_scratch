@@ -65,7 +65,8 @@ class Step {
 
 Every object inherits `==` and `!=`, which tell whether two objects are the very same one.
 A class can define them to compare the fields instead.
-The argument can be anything, so check its type first:
+The argument can be anything, so check its type first.
+In the example, `this` is the object that the method was called on, which is the one on the left:
 
 ```wren
 class Tile {
@@ -86,5 +87,3 @@ Tile.new("W") == "W" // => false
 
 Always define both.
 With only `==`, `!=` would still use the old rule, and the two could both be `true`.
-
-`this` is the object that the method was called on, here the one on the left.

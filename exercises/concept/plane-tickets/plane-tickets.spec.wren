@@ -36,6 +36,12 @@ Testie.test("Plane Tickets") { |do, skip|
     Expect.value(seats.isDone).toEqual(true)
   }
 
+  skip.test("task 2: no seats at all") {
+    var seats = PlaneTickets.seats(0)
+    seats.call()
+    Expect.value(seats.isDone).toEqual(true)
+  }
+
   skip.test("task 2: there is no row 13") {
     var seats = Next.values(PlaneTickets.seats(52), 52)
     Expect.value(seats[46..-1]).toEqual(["12C", "12D", "14A", "14B", "14C", "14D"])

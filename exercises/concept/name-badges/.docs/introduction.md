@@ -63,3 +63,10 @@ Several of them in a row give the first value that is not missing:
 ```wren
 null || null || "Bella" // => Bella
 ```
+
+`&&` gives one of its sides too: the left one if that counts as false, and otherwise the right one.
+So its result can be `null` where you expect `false`:
+
+```wren
+null && true // => null
+```

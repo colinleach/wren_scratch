@@ -2,7 +2,7 @@
 
 ## Custom Sequences
 
-A `for` loop works for lists, strings, ranges and maps.
+A `for` loop works for lists, strings and ranges.
 It also works for objects of your own classes, if they have two methods:
 
 - `iterate(iterator)` moves on to the next step;
@@ -42,6 +42,7 @@ for (number in Countdown.new(2)) {
 4. If `iterate` gives `false`, the loop ends.
 
 So `iterate` has to deal with `null` at the start, and to give `false` at the end.
+`0` does not end the loop, since it counts as true: only `false` does, and `null`.
 
 ### An iterator that remembers more
 

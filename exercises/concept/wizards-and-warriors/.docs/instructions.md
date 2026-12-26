@@ -4,7 +4,8 @@ In this exercise you are writing a part of the role-playing game "Wizards and Wa
 Its characters attack each other, and each kind of character has its own way to do so.
 
 The file has four classes, but they do not know about each other yet.
-**You have to add which class is based on which one**, and leave out the methods that a class can inherit.
+**You have to add which class is based on which one.**
+The methods that a class can inherit are not in the file, and you do not have to add them.
 
 ## 1. Describe a character
 

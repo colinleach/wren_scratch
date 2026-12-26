@@ -71,6 +71,7 @@ It returns a list of the ranks, from top to bottom.
 
 ```wren
 Chess.ranksSeenBy("white") // => [8, 7, 6, 5, 4, 3, 2, 1]
+Chess.ranksSeenBy("black") // => [1, 2, 3, 4, 5, 6, 7, 8]
 ```
 
 ## 6. Show the opening moves

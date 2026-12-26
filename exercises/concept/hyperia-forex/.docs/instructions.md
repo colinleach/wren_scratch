@@ -5,7 +5,7 @@ All the programs must learn to work with amounts of money in two currencies: the
 
 You have been asked to write the class `CurrencyAmount`.
 
-Amounts in different currencies cannot be compared by size, added or subtracted, since the exchange rate changes all the time.
+Amounts in different currencies cannot be compared by size, added, subtracted or divided by each other, since the exchange rate changes all the time.
 An operator that is asked to do so must abort with the message `"currencies do not match"`.
 
 ## 1. Make an amount of money

@@ -26,22 +26,24 @@ class Game {
 Game.rollTwice() <= 12 // => true
 ```
 
+With the name `dice`, Wren would look for a method called `dice`, and the error would be `Game metaclass does not implement 'dice'.`
+
 Do not write `Random.new()` inside a method.
 A new generator starts from the current time in seconds, so generators that are made within the same second all give the same numbers.
 
 ## What a generator can do
 
-Suppose that `random` is a generator:
+These are the most useful calls, for the generator `Dice`:
 
-| Call                      | Result                                                   |
-| ------------------------- | -------------------------------------------------------- |
-| `random.int(end)`         | a whole number from 0 up to, but not including, `end`    |
-| `random.int(start, end)`  | a whole number from `start` up to, but not including, `end` |
-| `random.float()`          | a number with a fraction, from 0 up to, but not including, 1 |
-| `random.float(start, end)` | a number with a fraction, from `start` up to, but not including, `end` |
-| `random.sample(list)`     | an item of the list                                      |
-| `random.sample(list, n)`  | a list of `n` items from different positions in the list |
-| `random.shuffle(list)`    | nothing, but the list is now in a random order           |
+| Call                     | Result                                                                 |
+| ------------------------ | ---------------------------------------------------------------------- |
+| `Dice.int(end)`          | a whole number from 0 up to, but not including, `end`                  |
+| `Dice.int(start, end)`   | a whole number from `start` up to, but not including, `end`            |
+| `Dice.float()`           | a number with a fraction, from 0 up to, but not including, 1           |
+| `Dice.float(start, end)` | a number with a fraction, from `start` up to, but not including, `end` |
+| `Dice.sample(list)`      | an item of the list                                                    |
+| `Dice.sample(list, n)`   | a list of `n` items from different positions in the list               |
+| `Dice.shuffle(list)`     | nothing, but the list is now in a random order                         |
 
 The `end` is never included, so a dice needs `int(1, 7)`.
 

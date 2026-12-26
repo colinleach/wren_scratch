@@ -76,8 +76,8 @@ If a constructor forgets `super`, Wren does not complain, but the fields of the 
 
 ## Overriding
 
-A method with the same signature as one of the superclass *overrides* it.
-Wren always takes the version of the object's own class, even when the call is in a method of the superclass:
+A method with the same name and number of parameters as one of the superclass *overrides* it.
+Wren looks for a method in the object's own class first, and then in the nearest superclass that has it, even when the call is in a method of the superclass:
 
 ```wren
 rex.speak() // => Rex says woof
@@ -86,7 +86,8 @@ Animal.new("Nemo").speak() // => Nemo says ...
 
 `speak` is written only once, and works for every animal.
 Code that works with objects does not have to know which class they are.
-This is called [*polymorphism*][wiki-polymorphism]:
+This is called [*polymorphism*][wiki-polymorphism].
+Here, a [`for` loop][concept-loops] goes through a [list][concept-lists] of animals:
 
 ```wren
 for (animal in [rex, Animal.new("Nemo")]) System.print(animal.sound)
@@ -118,7 +119,7 @@ Puppy.new("Bo").growl() // => woof!
 
 - In a getter, `super` has no parentheses.
 - In a method, they are needed, even if they are empty.
-- `super.name` calls another method of the superclass.
+- `super.sound`, as in `growl`, calls another method of the superclass.
 
 ## Fields
 
@@ -140,7 +141,7 @@ Cat.new("Tom").wrong // => null
 
 ## Showing an object
 
-`System.print`, interpolation and `join` all use the getter `toString`.
+`System.print`, interpolation and `join`, a method of [lists][concept-lists], all use the getter `toString`.
 Every object inherits one from `Object`, which can be overridden, as `Cat` does:
 
 ```wren
@@ -173,10 +174,12 @@ class Stack is List {} // Error: Class 'Stack' cannot inherit from built-in clas
 `Sequence` can, which is the subject of the [Custom Sequences concept][concept-custom-sequences].
 
 For the others, keep the object in a field instead.
-A `Stack` can *have* a list, and offer only the methods that a stack needs.
+A `Stack` can *have* a [list][concept-lists], and offer only the methods that a stack needs.
 This is often better than inheritance, which is best kept for things that really are a special kind of something else.
 
 [concept-custom-sequences]: https://exercism.org/tracks/wren/concepts/custom-sequences
+[concept-lists]: https://exercism.org/tracks/wren/concepts/lists
+[concept-loops]: https://exercism.org/tracks/wren/concepts/loops
 [ref-guide-inheritance]: https://wren.io/classes.html#inheritance
 [ref-guide-super]: https://wren.io/classes.html#super
 [wiki-polymorphism]: https://en.wikipedia.org/wiki/Polymorphism_(computer_science)

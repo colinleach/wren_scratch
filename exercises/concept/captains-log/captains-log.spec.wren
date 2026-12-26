@@ -11,6 +11,19 @@ class Many {
     for (i in 1..1000) results[function.call()] = true
     return results.keys.toList
   }
+
+  // Those of the goals that a function gives, when it is called up to 500000 times
+  static reached(goals, function) {
+    var found = {}
+    for (i in 1..500000) {
+      var result = function.call()
+      if (goals.contains(result)) {
+        found[result] = true
+        if (found.count == goals.count) break
+      }
+    }
+    return goals.where {|goal| found.containsKey(goal) }.toList
+  }
 }
 
 Testie.test("Captain's Log") { |do, skip|
@@ -35,6 +48,11 @@ Testie.test("Captain's Log") { |do, skip|
     Expect.value(wrong.keys.toList).toEqual([])
   }
 
+  skip.test("task 2: the lowest and the highest registry number can occur") {
+    var limits = ["NCC-1000", "NCC-9999"]
+    Expect.value(Many.reached(limits) { CaptainsLog.randomShipRegistryNumber() }).toEqual(limits)
+  }
+
   skip.test("task 2: registry numbers are different from each other") {
     var numbers = Many.results { CaptainsLog.randomShipRegistryNumber() }
     Expect.value(numbers.count).toBeGreaterThan(100)
@@ -54,6 +72,11 @@ Testie.test("Captain's Log") { |do, skip|
   skip.test("task 4: rounded stardates are within the limits") {
     var dates = Many.results { CaptainsLog.roundedStardate() }
     Expect.value(dates.where {|date| date < 41000 || date > 42000 }.toList).toEqual([])
+  }
+
+  skip.test("task 4: the lowest and the highest rounded stardate can occur") {
+    var limits = [41000, 42000]
+    Expect.value(Many.reached(limits) { CaptainsLog.roundedStardate() }).toEqual(limits)
   }
 
   skip.test("task 4: rounded stardates have at most one decimal") {

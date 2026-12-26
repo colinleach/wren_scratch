@@ -36,7 +36,8 @@ A new generator gets its starting point from the current time, in whole seconds.
 So generators that are made within the same second all give the same numbers:
 
 ```wren-ignore
-for (i in 1..3) System.print(Random.new().int(1000)) // the same number three times
+System.print(Random.new().int(1000))
+System.print(Random.new().int(1000)) // the same number again
 ```
 
 ## Whole numbers
@@ -79,7 +80,7 @@ Asking for more items than there are is an error, and so is asking for one from 
 Dice.sample([1, 2], 3) // Error: Not enough elements to sample.
 ```
 
-`sample` works only for lists.
+`sample` is meant for lists.
 For a range or a string, use `toList` first.
 
 `shuffle` changes the list itself, and gives `null`:

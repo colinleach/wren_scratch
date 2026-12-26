@@ -33,6 +33,7 @@ RecyclingRobot.isNumber(0 / 0) // => false
 
 Complete the method `isNumericString(value)`.
 It returns `true` if the value is a string that can be turned into a whole number, and `false` otherwise.
+You can assume that no string holds a number that is too large for Wren.
 
 ```wren
 RecyclingRobot.isNumericString("42") // => true
@@ -81,6 +82,8 @@ It returns the name of the bin for the value:
 | a boolean            | `"glass"`       |
 | an electronic device | `"electronics"` |
 | anything else        | `"other"`       |
+
+Here, every `Num` counts as a number, even one that is infinite or "not a number".
 
 ```wren
 RecyclingRobot.binFor("newspaper") // => paper

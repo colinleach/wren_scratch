@@ -54,6 +54,9 @@ Check.isLongText(42) // => false
 
 Without the check, `42.count` would be an error.
 
+`&&` also stops at `null`, and then its value is `null`, not `false`.
+If the result must be a boolean, write `value != null && ...`.
+
 ## Special numbers
 
 Dividing by zero gives a value that is a `Num`, but not a useful one.

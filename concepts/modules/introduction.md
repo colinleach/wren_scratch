@@ -28,6 +28,7 @@ System.print(MaxSide) // => 100
 
 The path starts with `./` for the same folder, and has no `.wren` at the end.
 After `for` come the names that you want to use.
+`MaxSide` starts with a capital letter, so that methods can use it too.
 
 The tests of the exercises begin in the same way, which is how they find your solution.
 
@@ -41,3 +42,5 @@ import "random" for Random
 var generator = Random.new()
 generator.int(10) < 10 // => true
 ```
+
+`Random.new()` makes an object that gives random numbers, and `int(10)` asks it for a whole number from 0 to 9.

@@ -1,5 +1,4 @@
 class SqueakyClean {
-
   static isDigit(char) {
     Fiber.abort("Remove this statement and implement this function")
   }

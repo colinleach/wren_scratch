@@ -38,6 +38,7 @@ Each call has its own `n`, and waits for the call inside it.
 
 If the base case is missing, or is never reached, the calls never end.
 With `if (n == 0)`, that happens for a negative `n`, or for `2.5`.
+Wren shows no error for this: the program goes on until it runs out of memory, or is stopped.
 
 ### Short forms
 

@@ -60,16 +60,16 @@ Take care: `-1` is also a valid index, that of the last item.
 
 ## Changing a list
 
-| Expression             | Effect                                             | Result                  |
-| ---------------------- | -------------------------------------------------- | ----------------------- |
-| `list[index] = item`   | replaces an item                                   | the item                |
-| `list.add(item)`       | adds an item at the end                            | the item                |
-| `list.addAll(other)`   | adds all the items of another list                 | the other list          |
-| `list.insert(index, item)` | adds an item at the index, and moves the rest up | the item              |
-| `list.removeAt(index)` | removes the item at the index                      | the item                |
-| `list.remove(item)`    | removes the first item that is equal to this one   | the item, or `null`     |
-| `list.swap(i, j)`      | exchanges two items                                | `null`                  |
-| `list.clear()`         | removes everything                                 | `null`                  |
+| Expression                 | Effect                                           | Result              |
+| -------------------------- | ------------------------------------------------ | ------------------- |
+| `list[index] = item`       | replaces an item                                 | the item            |
+| `list.add(item)`           | adds an item at the end                          | the item            |
+| `list.addAll(other)`       | adds all the items of another list               | the other list      |
+| `list.insert(index, item)` | adds an item at the index, and moves the rest up | the item            |
+| `list.removeAt(index)`     | removes the item at the index                    | the item            |
+| `list.remove(item)`        | removes the first item that is equal to this one | the item, or `null` |
+| `list.swap(i, j)`          | exchanges two items                              | `null`              |
+| `list.clear()`             | removes everything                               | `null`              |
 
 ```wren
 var queue = [5, 6]
@@ -103,7 +103,8 @@ At the start of a very long list it is slow, since every other item has to move.
 [0, 1] * 2 // => [0, 1, 0, 1]
 ```
 
-The right side of `+` must be a list as well, so write `list + [item]`.
+A single item must be put in a list first, so write `list + [item]`.
+Take care with a string, which is split into its characters: `[1] + "ab"` gives `[1, a, b]`.
 
 ## Lists are shared
 

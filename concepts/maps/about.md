@@ -10,8 +10,10 @@ It is written with braces, a colon between each key and its value, and commas be
 var prices = {"apple": 3, "pear": 4}
 prices["apple"] // => 3
 prices.count // => 2
-{}.isEmpty // => true
+prices.isEmpty // => false
 ```
+
+A statement cannot start with a map, since a brace at its start opens a block.
 
 The quotes around a key that is a string are needed.
 Without them, `{apple: 3}` would use the value of a variable called `apple` as the key, unlike in JavaScript.
@@ -104,8 +106,9 @@ total // => 7
 They are sequences, not lists, so use `toList` to get a list:
 
 ```wren
-{"apple": 3}.keys.toList // => [apple]
-{"apple": 3}.values.toList // => [3]
+var fruit = {"apple": 3}
+fruit.keys.toList // => [apple]
+fruit.values.toList // => [3]
 prices.values.contains(4) // => true
 ```
 
@@ -123,7 +126,9 @@ Collect the keys in a list first, and make the changes afterwards.
 As with lists, assigning a map to another variable does not copy it, and `==` tells whether two values are the same map:
 
 ```wren
-{} == {} // => false
+var one = {}
+var other = {}
+one == other // => false
 ```
 
 The tests of the exercises compare the entries.

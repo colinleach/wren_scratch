@@ -4,7 +4,7 @@
 
 - The [Custom Sequences concept][concept-custom-sequences] shows what the two methods have to do.
 - The Wren guide explains the [iterator protocol][ref-guide-protocol].
-- If the tests never finish, something goes through a sequence without an end.
+- If the tests never finish, something goes through a sequence without an end, or `iterate` never gives `false`.
 
 ## 1. Generate the Lucas numbers
 
@@ -27,6 +27,7 @@
 
 - Here, the current number is enough as the iterator.
 - There are two cases in which the sequence has ended: right at the start, or after some steps.
+- `0` is not `false`, and does not end a loop, so check for it.
 - Without its superclass, the class would have no `toList`.
 
 [concept-custom-sequences]: https://exercism.org/tracks/wren/concepts/custom-sequences

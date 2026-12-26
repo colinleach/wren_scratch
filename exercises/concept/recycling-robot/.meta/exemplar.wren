@@ -13,7 +13,7 @@ class RecyclingRobot {
     return number != null && number.isInteger
   }
 
-  static isNonEmptyList(value) { value is List && !value.isEmpty }
+  static isNonEmptyList(value) { value is List && value.count > 0 }
 
   static isElectronic(value) { value is ElectronicDevice }
 

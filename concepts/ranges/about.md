@@ -12,7 +12,8 @@ A [*range*][ref-guide-ranges] stands for a row of numbers, from a first one to a
 (1...5).toList // => [1, 2, 3, 4]
 ```
 
-Ruby uses the dots in the same way, but Rust and Kotlin do not.
+Ruby uses the dots in the same way.
+In Rust, `1..5` stops before 5.
 
 A range is a value of its own, of the class [`Range`][ref-core-range].
 It keeps only its two ends, so `1..1000000` takes no more memory than `1..2`:

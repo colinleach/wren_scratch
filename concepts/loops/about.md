@@ -78,6 +78,8 @@ for (i in 1..3) {
 square // Error: Variable is used but not defined.
 ```
 
+In a method, the message is a different one, such as `Shop metaclass does not implement 'square'.`, since Wren then looks for a method of that name.
+
 The same goes for the variable of the loop, and for the blocks of `if` and `while`.
 A `var` inside a block makes a new variable, even if there is one with the same name outside, so leave out `var` to change the outer one:
 

@@ -128,6 +128,10 @@ Testie.test("Recycling Robot") { |do, skip|
     Expect.value(RecyclingRobot.binFor(12)).toEqual("metal")
   }
 
+  skip.test("task 6: a number that is not a number goes with the numbers") {
+    Expect.value(RecyclingRobot.binFor(0 / 0)).toEqual("metal")
+  }
+
   skip.test("task 6: a boolean") {
     Expect.value(RecyclingRobot.binFor(false)).toEqual("glass")
   }

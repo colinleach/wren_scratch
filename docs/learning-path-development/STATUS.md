@@ -10,8 +10,8 @@ It was started on 2026-12-26.
 - `LEARNING_PATH_ROADMAP.md` plans 30 concepts with an exercise, and one that is docs only; `flowchart.md` is generated from it.
 - All 31 concepts are written, 30 of them with an exercise, and `config.json` has them all, with status `wip`.
   They have been checked with the scripts, and read through once by Claude while writing them, but not by a person.
-  The skill `review-syllabus` has reviewed 13 of them (batches 1 and 4, 2026-12-26), and all its findings were applied.
-  The other 18, and the structure of the syllabus as a whole, have not been reviewed in this way.
+  The skill `review-syllabus` has reviewed all of them, in two rounds (2026-12-26), and all its findings were applied; `syllabus-review.md` has the details.
+  The structure of the syllabus as a whole, and its readiness for a launch, have not been reviewed in this way.
 
 ## Decisions
 

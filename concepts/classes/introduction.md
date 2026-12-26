@@ -61,7 +61,9 @@ lamp.hours // => 5
 lamp.energy // => 300
 ```
 
-`burn` changes a field.
+`burn` changes a field, and has nothing to give back.
+A method like this can stop early with `return` alone, without a value.
+
 Here is what happens in `energy`: `_power` is the field, and `hours` is a call to the getter of the same object.
 
 ## Fields are private

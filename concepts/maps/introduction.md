@@ -13,6 +13,23 @@ prices.count // => 2
 
 `{}` is an empty map.
 
+A longer map can have each entry on a line of its own.
+The first brace must be on the same line as `return`:
+
+```wren
+class Animals {
+  static legs {
+    return {
+      "ant": 6,
+      "cat": 4,
+      "hen": 2
+    }
+  }
+}
+
+Animals.legs["ant"] // => 6
+```
+
 Keys are usually strings or numbers.
 They cannot be lists or other maps.
 The values can be anything.
@@ -79,6 +96,7 @@ The entries come in no particular order, so do not rely on one, even if it looks
 The getters `keys` and `values` of the map give only the keys or only the values, for use in a loop, or as a list with `toList`:
 
 ```wren
-{"apple": 3}.keys.toList // => [apple]
-{"apple": 3}.values.toList // => [3]
+var fruit = {"apple": 3}
+fruit.keys.toList // => [apple]
+fruit.values.toList // => [3]
 ```

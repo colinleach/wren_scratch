@@ -1,11 +1,11 @@
 class LucasNumbers is Sequence {
   construct new() {}
 
-  iterate(pair) {
+  iterate(iterator) {
     Fiber.abort("Remove this statement and implement this function")
   }
 
-  iteratorValue(pair) {
+  iteratorValue(iterator) {
     Fiber.abort("Remove this statement and implement this function")
   }
 
@@ -23,11 +23,11 @@ class Halving {
     Fiber.abort("Remove this statement and implement this function")
   }
 
-  iterate(number) {
+  iterate(iterator) {
     Fiber.abort("Remove this statement and implement this function")
   }
 
-  iteratorValue(number) {
+  iteratorValue(iterator) {
     Fiber.abort("Remove this statement and implement this function")
   }
 }

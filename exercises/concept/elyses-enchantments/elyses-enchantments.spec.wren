@@ -54,6 +54,12 @@ Testie.test("Elyse's Enchantments") { |do, skip|
     Expect.value(ElysesEnchantments.removeItem([1, 2, 3, 4], 3)).toEqual([1, 2, 3])
   }
 
+  skip.test("task 4: the stack itself has one card less") {
+    var cards = [3, 2, 6]
+    ElysesEnchantments.removeItem(cards, 1)
+    Expect.value(cards).toEqual([3, 6])
+  }
+
   skip.test("task 5: remove the top card") {
     Expect.value(ElysesEnchantments.removeItemFromTop([3, 2, 6, 4, 8])).toEqual([3, 2, 6, 4])
   }
@@ -66,6 +72,12 @@ Testie.test("Elyse's Enchantments") { |do, skip|
     Expect.value(ElysesEnchantments.removeItemFromTop([2, 5, 2])).toEqual([2, 5])
   }
 
+  skip.test("task 5: the stack itself has lost its top card") {
+    var cards = [3, 2, 6]
+    ElysesEnchantments.removeItemFromTop(cards)
+    Expect.value(cards).toEqual([3, 2])
+  }
+
   skip.test("task 6: add a card at the bottom") {
     Expect.value(ElysesEnchantments.insertItemAtBottom([5, 9, 7, 1], 8)).toEqual([8, 5, 9, 7, 1])
   }
@@ -74,12 +86,24 @@ Testie.test("Elyse's Enchantments") { |do, skip|
     Expect.value(ElysesEnchantments.insertItemAtBottom([], 6)).toEqual([6])
   }
 
+  skip.test("task 6: the stack itself has a new card at the bottom") {
+    var cards = [1, 2]
+    ElysesEnchantments.insertItemAtBottom(cards, 3)
+    Expect.value(cards).toEqual([3, 1, 2])
+  }
+
   skip.test("task 7: remove the bottom card") {
     Expect.value(ElysesEnchantments.removeItemAtBottom([8, 5, 9, 7, 1])).toEqual([5, 9, 7, 1])
   }
 
   skip.test("task 7: remove the bottom card, which is the only one") {
     Expect.value(ElysesEnchantments.removeItemAtBottom([7])).toEqual([])
+  }
+
+  skip.test("task 7: the stack itself has lost its bottom card") {
+    var cards = [3, 2, 6]
+    ElysesEnchantments.removeItemAtBottom(cards)
+    Expect.value(cards).toEqual([2, 6])
   }
 
   skip.test("task 8: a stack of the right size") {

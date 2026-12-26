@@ -117,7 +117,7 @@ Fibonacci.slow(15) // => 610
 Fibonacci.fast(60) // => 1548008755920
 ```
 
-`slow(60)` would take many years.
+`slow(60)` would take days.
 `fast` keeps the results in a [map][concept-maps], which is called [*memoization*][wiki-memoization].
 
 ## Functions

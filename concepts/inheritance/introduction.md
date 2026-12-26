@@ -35,11 +35,12 @@ rex.fetch() // => Rex brings the ball
 Constructors are not inherited, so each class needs its own.
 `super(...)` calls the constructor of the superclass, to set up its part of the object.
 It should come first.
+If you forget it, Wren does not complain, but the fields of the superclass stay `null`.
 
 ## Overriding
 
 `Dog` has its own `sound`, which *overrides* the one of `Animal`.
-Wren always takes the version of the object's own class, even when the call is in a method of the superclass:
+Wren looks for a method in the object's own class first, and then in the nearest superclass that has it, even when the call is in a method of the superclass:
 
 ```wren
 rex.speak() // => Rex says woof

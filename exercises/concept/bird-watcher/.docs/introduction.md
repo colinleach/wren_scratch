@@ -51,6 +51,7 @@ Shop.total([]) // => 0
 Wren has no `+=` or `++`.
 
 A variable that is declared inside a block is gone at the end of the block, so `var sum = 0` must come before the loop.
+If it were inside, `return sum` would give the error `Shop metaclass does not implement 'sum'.`, since Wren would look for a method of that name.
 
 ### Changing the items of a list
 

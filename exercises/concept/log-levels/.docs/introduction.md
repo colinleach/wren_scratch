@@ -37,6 +37,8 @@ file[0...dot] // => holiday
 file[dot + 1..-1] // => photo.png
 ```
 
+The arithmetic is done before the range is made, so `dot + 1..-1` starts one place after the dot.
+
 ### Trimming
 
 `trim()` removes the *whitespace* at both ends: spaces, tabs and line breaks.

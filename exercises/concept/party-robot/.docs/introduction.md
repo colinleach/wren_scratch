@@ -76,3 +76,13 @@ The getter `count` gives the number of characters:
 "hello".count // => 5
 "".count // => 0
 ```
+
+### Comparing
+
+`==` tells whether two strings have the same text, and gives `true` or `false`.
+Upper and lower case are different:
+
+```wren
+"tea" == "tea" // => true
+"tea" == "Tea" // => false
+```

@@ -14,7 +14,7 @@ The message can contain colons of its own.
 
 ```wren
 LogLevels.message("[ERROR]: Invalid operation") // => Invalid operation
-LogLevels.message("[WARNING]:  Disk almost full\r\n") // => Disk almost full
+LogLevels.message("[WARNING]:  Timezone not set\r\n") // => Timezone not set
 ```
 
 ## 2. Get the level from a log line
@@ -37,7 +37,7 @@ LogLevels.reformat("[INFO]: Operation completed") // => Operation completed (INF
 
 ## 4. Find the urgent lines
 
-Some lines need attention at once: every line of the level `ERROR`, and every line with the word `disk` in it, whatever its level.
+Some lines need attention at once: every line of the level `ERROR`, and every line that contains the text `disk`, in lower case, whatever its level.
 
 Complete the method `isUrgent(line)`.
 It returns `true` if the line is urgent, and `false` if not.

@@ -75,7 +75,9 @@ If the function is the only argument, the parentheses are left out as well:
 ```wren
 class Repeat {
   static threeTimes(function) {
-    for (i in 1..3) function.call(i)
+    for (i in 1..3) {
+      function.call(i)
+    }
   }
 }
 

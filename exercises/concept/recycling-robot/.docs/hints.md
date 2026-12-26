@@ -20,6 +20,7 @@
 - There is a [method][ref-core-num] that turns a string into a number, but it accepts only strings.
 - It gives `null` if the string is not a number.
 - A number can tell whether it is whole.
+- If a test receives `null` instead of `false`, compare with `null` explicitly.
 
 ## 4. Check for a list with items
 

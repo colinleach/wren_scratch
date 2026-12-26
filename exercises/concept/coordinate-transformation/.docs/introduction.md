@@ -48,7 +48,8 @@ Change.twice(addThree).call(1) // => 7
 ### Keeping state
 
 A closure can also assign to the variables that it remembers.
-They keep their value from one call to the next:
+The parameters of the method count as variables here too.
+They all keep their value from one call to the next:
 
 ```wren
 class Counter {

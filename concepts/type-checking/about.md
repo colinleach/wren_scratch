@@ -26,7 +26,7 @@ Every value has a class, though, and a program can ask for it.
 | `Class`  | the classes themselves         |
 
 An instance of a [subclass][concept-inheritance] counts too, so everything is an `Object`.
-Strings, lists, maps and ranges, and the results of `map` and `where`, are all instances of `Sequence`:
+Strings, lists, maps and ranges, and the results of `map` and `where`, which the [Sequences concept][concept-sequences] covers, are all instances of `Sequence`:
 
 ```wren
 class Vehicle {
@@ -105,6 +105,12 @@ Num.fromString("12 cats") // => null
 Num.fromString("") // => null
 ```
 
+A number that is too large for a `Num` is an error, not `null`:
+
+```wren
+Num.fromString("1e400") // Error: Number literal is too large.
+```
+
 Its argument must be a string, so check that first if you are not sure.
 
 ## The exact class
@@ -156,6 +162,7 @@ Good places for a check of the type are:
 
 [concept-errors]: https://exercism.org/tracks/wren/concepts/errors
 [concept-inheritance]: https://exercism.org/tracks/wren/concepts/inheritance
+[concept-sequences]: https://exercism.org/tracks/wren/concepts/sequences
 [ref-core-fromstring]: https://wren.io/modules/core/num.html#num.fromstring(value)
 [ref-core-type]: https://wren.io/modules/core/object.html#type
 [wiki-duck]: https://en.wikipedia.org/wiki/Duck_typing

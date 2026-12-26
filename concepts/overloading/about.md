@@ -35,7 +35,7 @@ Printer.line("=", 4, 2) // Error: Printer metaclass does not implement 'line(_,_
 ```
 
 A *metaclass* is the class of a class, which holds its static methods.
-So this message is about a static method, and one that begins with only `Printer` would be about an instance.
+So this message is about a static method, and one that begins with only `Printer` would be about an instance, as the [Classes concept][concept-classes] explains.
 
 Two methods with the same signature in one class are an error:
 
@@ -104,7 +104,7 @@ To treat different kinds of values differently, check the value inside the metho
 
 ## Constructors
 
-[Constructors][ref-guide-constructors] can be overloaded too:
+[Constructors][ref-guide-constructors], which the [Classes concept][concept-classes] covers, can be overloaded too:
 
 ```wren
 class Rectangle {
@@ -129,6 +129,7 @@ Rectangle.new(4).area // => 16
 
 [Functions][concept-functions], which are objects and not methods, cannot be overloaded, and they ignore any arguments that they do not need.
 
+[concept-classes]: https://exercism.org/tracks/wren/concepts/classes
 [concept-functions]: https://exercism.org/tracks/wren/concepts/functions
 [concept-type-checking]: https://exercism.org/tracks/wren/concepts/type-checking
 [ref-guide-constructors]: https://wren.io/classes.html#constructors

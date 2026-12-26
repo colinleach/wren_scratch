@@ -137,6 +137,7 @@ Careless.new() != Careless.new() // => true
 ```
 
 `contains` of a list uses `==`, so it finds an equal object.
+`indexOf` does not, and finds only the very same object.
 `Object.same(a, b)` still tells whether two values are the very same object, whatever `==` does.
 
 Even with `==`, your objects cannot be the keys of a map.

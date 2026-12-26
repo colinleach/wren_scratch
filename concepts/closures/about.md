@@ -135,7 +135,7 @@ button.call()
 lamp.on // => true
 ```
 
-This is different from JavaScript, where `this` depends on how a function is called.
+This is like an arrow function in JavaScript, but not like one written with `function`, where `this` depends on how it is called.
 
 ## Remembering results
 
