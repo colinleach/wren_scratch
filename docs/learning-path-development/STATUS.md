@@ -8,8 +8,9 @@ It was started on 2026-12-26.
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `scripts/`, adapted from the Rust fork.
 - `LEARNING_PATH_ROADMAP.md` plans 30 concepts with an exercise, and one that is docs only; `flowchart.md` is generated from it.
-- No concepts or concept exercises are written yet.
-  The next step is the skill `concept-cycle`, starting with `basics`.
+- The roadmap marks the concepts that are written with a ✅, and `config.json` has their exercises, all with status `wip`.
+  They have been checked with the scripts and reviewed by Claude, but not by a person.
+  The skill `concept-cycle` does the next one.
 
 ## Decisions
 

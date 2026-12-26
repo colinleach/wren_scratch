@@ -78,6 +78,7 @@ All of these were checked with `wrenc`. They matter in docs, exemplars and tests
 
 - **A body on one line returns its value; a longer one gives `null`** unless it has `return`.
   This goes for methods, functions and block arguments: `map` with a longer block and no `return` gives a list of `null`s.
+  `return` is a syntax error in a body on one line, and `return` with its value on the next line gives `null`.
 - **In a method, a lowercase name that is not a local variable or parameter is a call on `this`**, even if there is a variable of that name at the top level of the file: "A metaclass does not implement 'limit'."
   Names that start with a capital letter are looked up in the file, so write `var Limit = 5`.
 - `name` and `name()` are different methods, and neither stands in for the other: "String does not implement 'count()'."
@@ -86,7 +87,7 @@ All of these were checked with `wrenc`. They matter in docs, exemplars and tests
 - Fields (`_x`) belong to the class that uses them, so a subclass cannot see them. A field that was never set is `null`.
   Static methods cannot use them, but they can use static fields (`__x`).
 - `construct new() {}` is needed even when it does nothing: without it, a class has no `new()`.
-- **A line break ends a statement.** An operator or `&&` goes at the end of a line, not the start of the next; `else` goes on the same line as the `}` before it.
+- **A line break ends a statement.** An operator or `&&` goes at the end of a line, not the start of the next, where `- 2` is even a statement of its own, with no error; `else` goes on the same line as the `}` before it.
   A chained call can start a line after a name or another call, but not after a literal: `[1, 2]` and then `.count` on the next line is an error.
   A block with more than one statement cannot start on the line of its `{`.
 - Only `false` and `null` are false: `0`, `""` and `[]` are true. `&&` and `||` give one of their operands.

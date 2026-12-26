@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "lasagna.wren"
+    ],
+    "test": [
+      "lasagna.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "julia/lasagna"
+  ],
+  "blurb": "Learn the basics of Wren by cooking a delicious lasagna."
+}

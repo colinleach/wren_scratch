@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Wren code is organized into classes, whose static methods take arguments and return values. Whether a method needs \"return\" depends on where its line breaks are."
+}

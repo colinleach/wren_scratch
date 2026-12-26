@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://wren.io/syntax.html",
+    "description": "Syntax, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/variables.html",
+    "description": "Variables, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/classes.html",
+    "description": "Classes, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/method-calls.html",
+    "description": "Method Calls, in the Wren guide"
+  }
+]

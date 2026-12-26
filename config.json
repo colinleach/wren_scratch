@@ -33,6 +33,19 @@
     ]
   },
   "exercises": {
+    "concept": [
+      {
+        "slug": "lasagna",
+        "name": "Lasagna",
+        "uuid": "925fca21-e28c-47f3-aff9-791a75c4a65e",
+        "difficulty": 1,
+        "concepts": [
+          "basics"
+        ],
+        "prerequisites": [],
+        "status": "wip"
+      }
+    ],
     "practice": [
       {
         "slug": "hello-world",
@@ -1046,6 +1059,13 @@
       "swift-scheduling"
     ]
   },
+  "concepts": [
+    {
+      "uuid": "5f957b22-2247-47fd-b081-a03f5a90f256",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "title": "Familiar",

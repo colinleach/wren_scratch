@@ -35,7 +35,7 @@ The user accepted the order of the concepts on 2026-12-26.
 
 ## Concepts
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: comments; `class` with `static` getters and methods; parameters; a body on one line that returns its value, and a longer one that needs `return`; `var` and assignment; arithmetic with `+`, `-` and `*`; calling another static method of the same class by its name alone; that a line break ends a statement; `System.print`; what `Fiber.abort(...)` in a stub means

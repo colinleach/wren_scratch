@@ -8,8 +8,7 @@ description: Write a complete concept exercise for the Exercism Wren track, give
 Full documentation is at <https://exercism.org/docs/building/tracks/concept-exercises>.
 Follow the Markdown, wording and link style in `CLAUDE.md`: in particular, no contractions.
 
-`exercises/concept/lasagna/` (concept `basics`) is the model for every concept exercise, once it exists: read it before starting, and copy its structure.
-Until then, follow **Exercise layout** in `CLAUDE.md`, and `../rust_scratch/exercises/concept/lasagna/` for the docs.
+`exercises/concept/lasagna/` (concept `basics`) is the model for every concept exercise: read it before starting, and copy its structure.
 If an exercise teaches you something that this skill or `CLAUDE.md` has wrong or leaves out, correct them.
 
 ## Before starting
