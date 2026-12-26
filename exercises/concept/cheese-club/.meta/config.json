@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "cheese-club.wren"
+    ],
+    "test": [
+      "cheese-club.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "julia/cheese-club"
+  ],
+  "blurb": "Learn about sequences by working with the ratings of a cheese club."
+}

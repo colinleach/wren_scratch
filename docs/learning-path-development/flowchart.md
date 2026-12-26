@@ -78,6 +78,8 @@ functions -->|closures| closures["coordinate-transformation"]
 style closures fill:#0f0
 
 functions -->|sequences| sequences["cheese-club"]
+string-methods -->|sequences| sequences["cheese-club"]
+style sequences fill:#0f0
 
 sequences -->|reduce| reduce["librarians-ledger"]
 maps -->|reduce| reduce["librarians-ledger"]

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Lists, ranges, strings and maps are all sequences, with methods such as \"map\" and \"where\" that work on every item."
+}

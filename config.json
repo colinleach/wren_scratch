@@ -284,6 +284,20 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "2968fe60-ab99-4a93-b6b7-0203a1323ec5",
+        "difficulty": 4,
+        "concepts": [
+          "sequences"
+        ],
+        "prerequisites": [
+          "functions",
+          "string-methods"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1394,6 +1408,11 @@
       "uuid": "16db1fa4-ce9a-49f1-b1a3-6b2e2ff5ad7c",
       "slug": "closures",
       "name": "Closures"
+    },
+    {
+      "uuid": "24ecf85f-9fab-49ac-bccd-ea71d69d10c6",
+      "slug": "sequences",
+      "name": "Sequences"
     }
   ],
   "key_features": [

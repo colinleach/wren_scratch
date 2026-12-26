@@ -156,9 +156,9 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: functions that use the variables around them; returning a function; state that lasts between calls; each call making its own variables; using `this` and fields in a block
 - **Concept Exercise**: *Coordinate Transformation* (`coordinate-transformation`, existing story, from `javascript/coordinate-transformation`): translate, scale, compose and remember
 
-### `sequences`
+### `sequences` ✅
 
-- **Prerequisites**: `functions`
+- **Prerequisites**: `functions`, `string-methods`
 - **Teaches**: `map` and `where`, which are lazy, and `toList`; `each`, `any`, `all`, `count` with a condition, `take`, `skip` and `join`; chains of calls and where their lines break; what else is a `Sequence`
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`): choose and change items of a list
 
