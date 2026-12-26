@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A recursive method calls itself with a smaller problem, until the problem is so small that the answer is known."
+}

@@ -62,6 +62,7 @@ loops -->|maps| maps["gross-store"]
 style maps fill:#0f0
 
 loops -->|recursion| recursion["pipers-pie"]
+style recursion fill:#0f0
 
 loops -->|code-points| code-points["squeaky-clean"]
 string-methods -->|code-points| code-points["squeaky-clean"]

@@ -218,6 +218,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "4c41c4fa-b8cf-4453-adf6-a7f0481d8d76",
+        "difficulty": 4,
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1303,6 +1316,11 @@
       "uuid": "69a972d6-75f8-409c-86f2-0c2aed2d6fa4",
       "slug": "maps",
       "name": "Maps"
+    },
+    {
+      "uuid": "fb2ab075-076b-4f7a-8f65-bc94e8e63c1e",
+      "slug": "recursion",
+      "name": "Recursion"
     }
   ],
   "key_features": [

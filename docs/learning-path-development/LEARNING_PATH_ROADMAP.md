@@ -125,7 +125,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: map literals; `[key]`, with `null` for a missing one; adding and changing; `containsKey`, `remove` and `count`; `for` over entries with `key` and `value`; `keys` and `values`; which values can be keys; that the order is not to be relied on
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`): units of measure, and items on a customer's bill
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: base and recursive cases; static methods that call themselves; recursion against a loop; helper methods with an accumulator
