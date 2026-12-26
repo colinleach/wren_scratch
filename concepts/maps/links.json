@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/maps.html",
+    "description": "Maps, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/map.html",
+    "description": "The Map class"
+  }
+]

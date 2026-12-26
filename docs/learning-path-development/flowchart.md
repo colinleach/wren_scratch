@@ -59,6 +59,7 @@ null -->|loops| loops["bird-watcher"]
 style loops fill:#0f0
 
 loops -->|maps| maps["gross-store"]
+style maps fill:#0f0
 
 loops -->|recursion| recursion["pipers-pie"]
 

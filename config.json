@@ -205,6 +205,19 @@
           "null"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "gross-store",
+        "name": "Gross Store",
+        "uuid": "1a0c893f-d253-41ec-80fd-a6c680732572",
+        "difficulty": 3,
+        "concepts": [
+          "maps"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1285,6 +1298,11 @@
       "uuid": "e4f43dea-f0ee-46e1-8423-b25265150e76",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "69a972d6-75f8-409c-86f2-0c2aed2d6fa4",
+      "slug": "maps",
+      "name": "Maps"
     }
   ],
   "key_features": [

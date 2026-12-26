@@ -119,7 +119,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `for` over a range, a list or a string; `while`; `break` and `continue`; assigning to a variable to add things up; changing the items of a list by index; block scope
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `javascript/bird-watcher`): totals, weeks and corrections of a bird count
 
-### `maps`
+### `maps` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: map literals; `[key]`, with `null` for a missing one; adding and changing; `containsKey`, `remove` and `count`; `for` over entries with `key` and `value`; `keys` and `values`; which values can be keys; that the order is not to be relied on
