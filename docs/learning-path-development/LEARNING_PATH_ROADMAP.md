@@ -227,7 +227,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Plane Tickets* (`plane-tickets`, existing story, from `python/plane-tickets`): generate seats one by one, and give them to passengers
 - **Note**: the exercise only takes values out; passing them in is for `about.md`
 
-### `modules`
+### `modules` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: `import ... for ...`, also with `as`; relative paths and installed packages; what a module makes visible; when its code runs; the modules of Wren Console

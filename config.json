@@ -1601,6 +1601,11 @@
       "uuid": "c39301b6-4c07-4d21-9105-2bfa2c8525b1",
       "slug": "fibers",
       "name": "Fibers"
+    },
+    {
+      "uuid": "86630816-1919-4905-9805-d32a30526a16",
+      "slug": "modules",
+      "name": "Modules"
     }
   ],
   "key_features": [

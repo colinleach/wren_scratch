@@ -143,6 +143,7 @@ It writes `results.json` version 2, with a result for each test, in the order of
   A syntax error, or a class that is missing, gives `error`, with no results at all.
 - What the solution prints with `System.print` is not reported, whether the tests pass or not.
 - An error that is not a string, as from `Fiber.abort(42)`, stops the whole runner with "Num does not implement 'error'.": always abort with a string.
+- So does a `Fiber.yield` outside a fiber of the solution's own, with "Null does not implement 'error'.".
 - It has no time limit of its own. The scripts here stop it after 20 seconds, and report `timeout`.
 - The matchers are `toEqual`, `toNotEqual`, `toBe` (the same as `toEqual`), `toBeGreaterThan`, `toBeGreaterThanOrEqual`, `toBeLessThan`, `toBeLessThanOrEqual`, `toIncludeSameItemsAs`, `toBeNull()`, `toBeDefined()`, `toAbortWith` and `toNotAbort()`. There is none for "close to".
 

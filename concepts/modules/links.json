@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wren.io/modularity.html",
+    "description": "Modularity, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/",
+    "description": "The modules of Wren"
+  },
+  {
+    "url": "https://github.com/joshgoebel/wren-console",
+    "description": "Wren Console, which this track uses"
+  }
+]

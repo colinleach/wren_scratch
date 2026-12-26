@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A module is a file of Wren code. With \"import\", a program can use the classes and variables of other modules."
+}
