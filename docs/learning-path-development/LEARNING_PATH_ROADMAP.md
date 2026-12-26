@@ -137,7 +137,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: characters as strings of one code point; `codePoints` and `bytes`; `String.fromCodePoint`; comparing and changing code points, for example to change case; `count` against the positions of bytes
 - **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `ranges`
 - **Teaches**: `import "random" for Random`; `Random.new()`, also with a seed; `int`, `float`, `sample` and `shuffle`, and which ends are included

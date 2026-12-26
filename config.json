@@ -245,6 +245,19 @@
           "string-methods"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "ed907f1d-ae3d-4d69-9697-5f0f7299266a",
+        "difficulty": 3,
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "ranges"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1340,6 +1353,11 @@
       "uuid": "fe0b98bf-56de-400d-8fc1-2bff23330ddf",
       "slug": "code-points",
       "name": "Code Points"
+    },
+    {
+      "uuid": "7f3c4670-c9f3-4ef5-8fc5-9788e0f7aab2",
+      "slug": "randomness",
+      "name": "Randomness"
     }
   ],
   "key_features": [

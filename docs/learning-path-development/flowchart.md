@@ -69,6 +69,7 @@ string-methods -->|code-points| code-points["squeaky-clean"]
 style code-points fill:#0f0
 
 ranges -->|randomness| randomness["captains-log"]
+style randomness fill:#0f0
 
 loops -->|functions| functions["secret-agent"]
 

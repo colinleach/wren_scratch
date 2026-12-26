@@ -58,7 +58,7 @@ FEATURES = {
     "booleans": r"&&|\|\||!(?!=)|\b(?:true|false)\b",
     "conditionals": r"\bif\b|\?.*:| (?:==|!=|<=|>=|<|>) ",
     "bitwise-operations": r"<<|>>|\^|~| & | \| ",
-    "loops": r"\b(?:while|for)\b",
+    "loops": r"\b(?:while|for) ?\(",
     "ranges": r"\.\.",
     "strings": r'""',
     "lists": r"(?:^|[(=,:] ?|return )\[|\bList\b",

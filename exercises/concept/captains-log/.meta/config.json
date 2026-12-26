@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "captains-log.wren"
+    ],
+    "test": [
+      "captains-log.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "julia/captains-log"
+  ],
+  "blurb": "Learn about randomness by inventing entries for the log of a starship."
+}

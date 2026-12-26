@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/modules/random/",
+    "description": "The random module"
+  },
+  {
+    "url": "https://wren.io/modules/random/random.html",
+    "description": "The Random class"
+  }
+]
