@@ -52,6 +52,8 @@ Complete the method `findFile(files, isWanted)`.
 It takes a list of file names, and a function that returns `true` for a name that you want.
 The method returns the first name that is wanted, or `null` if there is none.
 
+In this example, the function uses `endsWith`, a method that tells whether a string ends with a certain text.
+
 ```wren
 var files = ["lunch menu", "plans.secret", "rota"]
 SecretAgent.findFile(files) {|file| file.endsWith(".secret") } // => plans.secret

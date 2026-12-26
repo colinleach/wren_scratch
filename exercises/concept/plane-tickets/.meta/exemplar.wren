@@ -29,9 +29,9 @@ class PlaneTickets {
   }
 
   static assignSeats(passengers) {
-    var seats = seats(passengers.count)
+    var free = seats(passengers.count)
     var assigned = {}
-    for (passenger in passengers) assigned[passenger] = seats.call()
+    for (passenger in passengers) assigned[passenger] = free.call()
     return assigned
   }
 

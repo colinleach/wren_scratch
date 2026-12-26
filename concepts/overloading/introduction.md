@@ -28,7 +28,7 @@ If no method fits, the message shows the signature that was looked for:
 Printer.line("=", 4, 2) // Error: Printer metaclass does not implement 'line(_,_,_)'.
 ```
 
-"Printer metaclass" is Wren's way to say that the method was called on the class itself, not on an instance.
+"Printer metaclass" is Wren's way to say that the method was called on the class itself.
 
 ## Default values
 

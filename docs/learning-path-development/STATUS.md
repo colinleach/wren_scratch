@@ -8,9 +8,9 @@ It was started on 2026-12-26.
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `scripts/`, adapted from the Rust fork.
 - `LEARNING_PATH_ROADMAP.md` plans 30 concepts with an exercise, and one that is docs only; `flowchart.md` is generated from it.
-- The roadmap marks the concepts that are written with a ✅, and `config.json` has their exercises, all with status `wip`.
-  They have been checked with the scripts and reviewed by Claude, but not by a person.
-  The skill `concept-cycle` does the next one.
+- All 31 concepts are written, 30 of them with an exercise, and `config.json` has them all, with status `wip`.
+  They have been checked with the scripts, and read through once by Claude while writing them, but not by a person.
+  A full review, with the skill `review-syllabus`, has not been done.
 
 ## Decisions
 
@@ -22,6 +22,9 @@ These were made by Claude on 2026-12-26, while adapting the skills, and are open
 
 - **Stubs**: the same `Fiber.abort` line as in the practice exercises.
 - **Checked code in docs**: results are written as `// => 12`, and expected errors as `// Error: ...`, so that `scripts/check_concept_docs.py` can run every example.
+- **Prerequisites** that differ from the first plan, because the exercises needed them: `strings` for `overloading`, `null` for `loops`, `string-methods` for `sequences`, `sequences` and `code-points` for `sorting`, and `maps` for `getters-setters`.
+- **Incomplete stubs**: `lillys-lasagna-leftovers` leaves out the shorter versions of the methods, `wizards-and-warriors` and `lucas-numbers` leave out superclasses, and `captains-log` leaves out the import, since writing these is what the exercises are about.
+  The instructions say so.
 - **No `LICENSE`** in each concept exercise, unlike the practice exercises.
 
 ## Deferred work

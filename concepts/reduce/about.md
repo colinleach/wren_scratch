@@ -97,7 +97,7 @@ A loop is often easier to read when the function is long, when the result is a l
 `reduce` also cannot stop early: it always goes through all the items.
 Use `any`, `all`, or a loop with `return` for that.
 
-To turn items into a string, `join` is simpler, and faster too.
+To turn items into a string, `join` is simpler.
 
 [concept-sequences]: https://exercism.org/tracks/wren/concepts/sequences
 [ref-core-reduce]: https://wren.io/modules/core/sequence.html#reduce(function)

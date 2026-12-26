@@ -14,7 +14,7 @@ prices.count // => 2
 `{}` is an empty map.
 
 Keys are usually strings or numbers.
-They cannot be lists, or objects of your own classes.
+They cannot be lists or other maps.
 The values can be anything.
 
 ## Missing keys

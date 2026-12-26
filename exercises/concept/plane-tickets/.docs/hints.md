@@ -4,6 +4,7 @@
 
 - The [Fibers concept][concept-fibers] shows how a fiber hands over one value after another.
 - Each method that returns a fiber needs `Fiber.new`, with `Fiber.yield` inside its block.
+- If all the tests are gone, and there is only the message `Null does not implement 'error'.`, a `Fiber.yield` is outside such a block.
 - The Wren documentation has all the methods of [fibers][ref-core-fiber].
 
 ## 1. Generate the seat letters

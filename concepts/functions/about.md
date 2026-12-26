@@ -20,7 +20,7 @@ greet.call() // => Hello!
 ```
 
 A function is called with its method `call`.
-Wren takes `double(5)` for the call of a method named `double`, not of the function in the variable, so it does not work.
+`double(5)` is a syntax error, since only methods are called with parentheses straight after the name.
 
 As with methods, a body on one line returns its value, and a longer one gives `null` unless it has `return`:
 
