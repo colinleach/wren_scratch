@@ -21,6 +21,7 @@ basics -->|booleans| booleans["annalyns-infiltration"]
 style booleans fill:#0f0
 
 basics -->|numbers| numbers["currency-exchange"]
+style numbers fill:#0f0
 
 numbers -->|bitwise-operations| bitwise-operations["secrets"]
 

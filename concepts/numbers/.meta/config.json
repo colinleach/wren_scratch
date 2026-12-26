@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Wren has one type of number, \"Num\", for whole numbers and fractions alike. Its methods round, compare and raise to a power."
+}

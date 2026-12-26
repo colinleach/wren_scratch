@@ -49,7 +49,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): which actions are possible, given who is awake
 - **Note**: what counts as true, and `&&` and `||` returning an operand, are for `null` and `conditionals`
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: `Num`, the only number type; `/` always giving a fraction; `%` and its sign; `floor`, `ceil`, `round`, `truncate`, `abs`, `min`, `max` and `pow`; how a minus sign combines with a method call; how numbers print; limits of precision

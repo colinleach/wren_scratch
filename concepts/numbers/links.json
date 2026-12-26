@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wren.io/values.html#numbers",
+    "description": "Numbers, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/num.html",
+    "description": "The Num class"
+  },
+  {
+    "url": "https://0.30000000000000004.com/",
+    "description": "Floating Point Math: why 0.1 + 0.2 is not 0.3"
+  }
+]
