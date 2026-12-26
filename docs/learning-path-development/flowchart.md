@@ -1,0 +1,89 @@
+# Concept tree for the Wren syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Pale green boxes have the concept's docs written, bright green boxes have the exercise too, and white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `modules`.
+
+```mermaid
+graph TD
+
+start(("Start")) -->|basics| basics["lasagna"]
+
+basics -->|booleans| booleans["annalyns-infiltration"]
+
+basics -->|numbers| numbers["currency-exchange"]
+
+numbers -->|bitwise-operations| bitwise-operations["secrets"]
+
+booleans -->|conditionals| conditionals["cars-assemble"]
+numbers -->|conditionals| conditionals["cars-assemble"]
+
+numbers -->|strings| strings["party-robot"]
+
+conditionals -->|null| null["name-badges"]
+strings -->|null| null["name-badges"]
+
+null -->|classes| classes["need-for-speed"]
+
+conditionals -->|lists| lists["elyses-enchantments"]
+
+lists -->|overloading| overloading["lillys-lasagna-leftovers"]
+
+lists -->|ranges| ranges["chess-game"]
+strings -->|ranges| ranges["chess-game"]
+
+ranges -->|string-methods| string-methods["log-levels"]
+
+ranges -->|loops| loops["bird-watcher"]
+
+loops -->|maps| maps["gross-store"]
+null -->|maps| maps["gross-store"]
+
+loops -->|recursion| recursion["pipers-pie"]
+
+loops -->|code-points| code-points["squeaky-clean"]
+string-methods -->|code-points| code-points["squeaky-clean"]
+
+ranges -->|randomness| randomness["captains-log"]
+
+loops -->|functions| functions["secret-agent"]
+
+functions -->|closures| closures["coordinate-transformation"]
+null -->|closures| closures["coordinate-transformation"]
+
+functions -->|sequences| sequences["cheese-club"]
+
+sequences -->|reduce| reduce["librarians-ledger"]
+maps -->|reduce| reduce["librarians-ledger"]
+
+functions -->|sorting| sorting["ordering-ordeal"]
+
+functions -->|errors| errors["factory-sensors"]
+null -->|errors| errors["factory-sensors"]
+
+classes -->|getters-setters| getters-setters["weighing-machine"]
+errors -->|getters-setters| getters-setters["weighing-machine"]
+
+classes -->|static-fields| static-fields["camp-badges"]
+
+classes -->|inheritance| inheritance["wizards-and-warriors"]
+
+inheritance -->|type-checking| type-checking["recycling-robot"]
+maps -->|type-checking| type-checking["recycling-robot"]
+
+type-checking -->|operator-overloading| operator-overloading["hyperia-forex"]
+errors -->|operator-overloading| operator-overloading["hyperia-forex"]
+
+inheritance -->|custom-sequences| custom-sequences["lucas-numbers"]
+sequences -->|custom-sequences| custom-sequences["lucas-numbers"]
+
+errors -->|fibers| fibers["plane-tickets"]
+maps -->|fibers| fibers["plane-tickets"]
+```

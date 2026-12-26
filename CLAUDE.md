@@ -212,7 +212,7 @@ Link every mention, not only the first; define each label once per file.
 
 ## Concepts and concept exercises
 
-The plan for the syllabus will be `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, which the `syllabus-design` skill writes; it does not exist yet, and most of the other skills need it.
+The plan for the syllabus is `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill.
 Keep it in step with `concepts/` and `config.json`.
 A ✅ there means that the concept's **docs** are written; whether its exercise exists is recorded only in `config.json`.
 `docs/learning-path-development/STATUS.md` records decisions made outside the roadmap, open questions and deferred work; keep it up to date.

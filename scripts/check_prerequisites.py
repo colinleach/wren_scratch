@@ -53,8 +53,7 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 # Patterns that show an exemplar uses a concept's features.
 # They run on code with comments and string literals removed, one line at a time.
 # Docs-only concepts are left out: no exercise can have them as prerequisites.
-# These slugs are a guess, made before there was a roadmap. A slug that is not in the roadmap is ignored,
-# so rename them to match it, and test each pattern when its concept's exercise is written.
+# A slug that is not in the roadmap is ignored. Test each pattern when its concept's exercise is written.
 FEATURES = {
     "booleans": r"&&|\|\||!(?!=)|\b(?:true|false)\b",
     "conditionals": r"\bif\b|\?.*:| (?:==|!=|<=|>=|<|>) ",
@@ -65,21 +64,23 @@ FEATURES = {
     "lists": r"(?:^|[(=,:] ?|return )\[|\bList\b",
     "maps": r"(?:[(=] ?|return )\{(?:\}|$|[^|]*:)|\bMap\b|\.containsKey\(",
     "null": r"\bnull\b",
-    "constructors": r"^\s*construct\b",
-    "fields": r"(?<!\w)_[a-z]\w*",
+    "classes": r"^\s*construct\b|(?<!\w)_[a-z]\w*",
     "static-fields": r"(?<!\w)__[a-z]\w*",
-    "setters": r"^\s*(?:static )?\w+ ?= ?\(\w+\)",
+    "getters-setters": r"^\s*(?:static )?\w+ ?= ?\(\w+\)",
     "inheritance": r"^\s*class \w+ is\b|\bsuper\b",
     "operator-overloading": r"^\s*(?:[-+*/%<>~!&|^]|[<>=!]=|\.\.\.?) ?(?:\(\w+\) ?)?\{|^\s*\[\w[\w, ]*\] ?(?:=|\{)",
     "functions": r"\bFn\b|\.call\(",
     "closures": r"[)\w] ?\{ ?\|",
-    "sequences": r"\.(?:map|where|reduce|each|any|all|toList|take|skip)\b",
-    "implementing-sequences": r"\biterat(?:e|orValue)\(|\bis Sequence\b",
-    "fibers": r"\bFiber\.(?:new|yield)\b",
+    "sequences": r"\.(?:map|where|each|any|all|toList|take|skip)\b",
+    "custom-sequences": r"\biterat(?:e|orValue)\(|\bis Sequence\b",
+    "fibers": r"\bFiber\.yield\b",
+    "reduce": r"\.reduce\b",
+    "sorting": r"\.sort\b",
+    "string-methods": r"\.(?:startsWith|endsWith|replace|split|trim|trimStart|trimEnd)\b",
+    "code-points": r"\.(?:codePoints|bytes|fromCodePoint|fromByte)\b",
     "errors": r"\bFiber\.abort\b|\.try\(",
     "type-checks": r"^(?!\s*class\b).*\bis \w|\.type\b",
     "randomness": r"\bRandom\b",
-    "modules": r"^\s*import\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

@@ -7,12 +7,14 @@ It was started on 2026-12-26.
 ## Where things stand
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `scripts/`, adapted from the Rust fork.
-- There is no roadmap yet, and there are no concepts or concept exercises.
-  The next step is the skill `syllabus-design`, which writes `LEARNING_PATH_ROADMAP.md`.
+- `LEARNING_PATH_ROADMAP.md` plans 30 concepts with an exercise, and one that is docs only; `flowchart.md` is generated from it.
+- No concepts or concept exercises are written yet.
+  The next step is the skill `concept-cycle`, starting with `basics`.
 
 ## Decisions
 
 - **Commit and push at each stage** (2026-12-26, by the user), without asking.
+- **The order of the roadmap** (2026-12-26, by the user), with one concept on fibers, and `modules` as docs only.
 - **Test names** (2026-12-26, by the user): `task 1: ...` for now, since the test runner reports no tasks.
 
 These were made by Claude on 2026-12-26, while adapting the skills, and are open to change:
@@ -23,7 +25,8 @@ These were made by Claude on 2026-12-26, while adapting the skills, and are open
 
 ## Deferred work
 
-- **The patterns** in `FEATURES` in `scripts/check_prerequisites.py` use guessed concept slugs: rename them to match the roadmap.
+- **Icons**: the website has none for `currency-exchange`, `lillys-lasagna-leftovers`, `chess-game`, `pipers-pie`, `librarians-ledger`, `ordering-ordeal`, `camp-badges`, `lucas-numbers` and `plane-tickets`.
+  The skill `request-exercise-icon` asks for one, in a public issue.
 - **The test runner** gives no `task_id`, so the website cannot group tests by task.
   It will need to be changed later to handle tasks, in `exercism/wren-test-runner`; then look again at the names of the tests.
 - `status.concept_exercises` in `config.json` is `false`, and new exercises should be `wip`, until the syllabus is ready.
