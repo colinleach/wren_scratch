@@ -28,6 +28,7 @@ style bitwise-operations fill:#0f0
 
 booleans -->|conditionals| conditionals["cars-assemble"]
 numbers -->|conditionals| conditionals["cars-assemble"]
+style conditionals fill:#0f0
 
 numbers -->|strings| strings["party-robot"]
 

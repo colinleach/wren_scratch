@@ -83,6 +83,20 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "02e6f23b-117a-47cf-83eb-6b2dd1c089be",
+        "difficulty": 2,
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "booleans",
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1118,6 +1132,11 @@
       "uuid": "cdedd4d5-30b4-4d60-9539-fd3064d6f92d",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "a756463e-aff1-4275-be15-0ee1e390bfe1",
+      "slug": "conditionals",
+      "name": "Conditionals"
     }
   ],
   "key_features": [

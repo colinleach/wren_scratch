@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Comparisons such as \"<\" and \"==\" give a boolean, and \"if\" and \"?:\" use one to decide what happens next."
+}

@@ -61,7 +61,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `&`, `|`, `^`, `~`, `<<` and `>>` on unsigned 32-bit integers; hexadecimal literals; masks
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `booleans`, `numbers`
 - **Teaches**: `==`, `!=`, `<`, `<=`, `>` and `>=`; `if`, `else if` and `else`, and where the line breaks go; early `return`; the conditional operator `?:`
