@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "need-for-speed.wren"
+    ],
+    "test": [
+      "need-for-speed.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "java/need-for-speed"
+  ],
+  "blurb": "Learn about classes by racing remote-controlled cars."
+}

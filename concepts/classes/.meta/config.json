@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A class describes objects that keep their own data in fields. A constructor makes a new object, and methods work with its fields."
+}

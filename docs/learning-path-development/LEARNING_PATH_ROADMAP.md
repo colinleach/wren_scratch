@@ -81,7 +81,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Name Badges* (`name-badges`, existing story, from `julia/name-badges`): badges for employees who may have no ID or department
 - **Note**: leave out the change to upper case, and the task on lists of salaries
 
-### `classes`
+### `classes` ✅
 
 - **Prerequisites**: `null`
 - **Teaches**: `construct`, and that a class without one cannot be made; constructors with different names; fields that start with `_`, are private, and start as `null`; instance methods and getters; methods that change a field; `this`

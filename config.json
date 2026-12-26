@@ -124,6 +124,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "need-for-speed",
+        "name": "Need for Speed",
+        "uuid": "b9a00b7c-6afc-4961-88f5-40c38e19dd4a",
+        "difficulty": 3,
+        "concepts": [
+          "classes"
+        ],
+        "prerequisites": [
+          "null"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1174,6 +1187,11 @@
       "uuid": "7535d922-b4a4-40d7-911f-d09250c096aa",
       "slug": "null",
       "name": "Null"
+    },
+    {
+      "uuid": "b57fe4cf-3971-486c-baba-a8926ed2ec69",
+      "slug": "classes",
+      "name": "Classes"
     }
   ],
   "key_features": [

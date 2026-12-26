@@ -38,6 +38,7 @@ strings -->|null| null["name-badges"]
 style null fill:#0f0
 
 null -->|classes| classes["need-for-speed"]
+style classes fill:#0f0
 
 conditionals -->|lists| lists["elyses-enchantments"]
 
