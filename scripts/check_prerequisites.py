@@ -66,9 +66,9 @@ FEATURES = {
     "null": r"\bnull\b",
     "classes": r"^\s*construct\b|(?<!\w)_[a-z]\w*",
     "static-fields": r"(?<!\w)__[a-z]\w*",
-    "getters-setters": r"^\s*(?:static )?\w+ ?= ?\(\w+\)",
+    "getters-setters": r"^\s*(?:static )?(?:\w+|\[\w[\w, ]*\]) ?= ?\(\w+\)|^\s*\[\w[\w, ]*\] ?\{",
     "inheritance": r"^\s*class \w+ is\b|\bsuper\b",
-    "operator-overloading": r"^\s*(?:[-+*/%<>~!&|^]|[<>=!]=|\.\.\.?) ?(?:\(\w+\) ?)?\{|^\s*\[\w[\w, ]*\] ?(?:=|\{)",
+    "operator-overloading": r"^\s*(?:[-+*/%<>~!&|^]|[<>=!]=|\.\.\.?) ?(?:\(\w+\) ?)?\{",
     "functions": r"\bFn\b|\.call\(|[)\w] ?\{ ?\|",  # no pattern can tell a closure from another function
     "sequences": r"\.(?:map|where|each|any|all|take|skip)\b",
     "custom-sequences": r"\biterat(?:e|orValue)\(|\bis Sequence\b",

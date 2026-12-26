@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "weighing-machine.wren"
+    ],
+    "test": [
+      "weighing-machine.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "csharp/weighing-machine"
+  ],
+  "blurb": "Learn about getters and setters by modelling a weighing machine."
+}

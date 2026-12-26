@@ -182,9 +182,9 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Factory Sensors* (`factory-sensors`, existing story, from `julia/factory-sensors`): check the readings of a machine, and react to what goes wrong
 - **Note**: a fiber is only a way to catch errors here; `yield` waits for `fibers`
 
-### `getters-setters`
+### `getters-setters` ✅
 
-- **Prerequisites**: `classes`, `errors`
+- **Prerequisites**: `classes`, `errors`, `maps`
 - **Teaches**: setters, `name=(value)`; getters that calculate; checking a value before it is stored; leaving out a setter; subscripts, `[i]` and `[i]=(value)`
 - **Concept Exercise**: *Weighing Machine* (`weighing-machine`, existing story, from `csharp/weighing-machine`): a scale with a precision, a tare and a checked weight
 

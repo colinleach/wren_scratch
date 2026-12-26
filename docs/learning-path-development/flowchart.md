@@ -94,6 +94,8 @@ style errors fill:#0f0
 
 classes -->|getters-setters| getters-setters["weighing-machine"]
 errors -->|getters-setters| getters-setters["weighing-machine"]
+maps -->|getters-setters| getters-setters["weighing-machine"]
+style getters-setters fill:#0f0
 
 classes -->|static-fields| static-fields["camp-badges"]
 

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A setter runs when a value is assigned to a property of an object, so it can check or change the value. Subscripts do the same for square brackets."
+}

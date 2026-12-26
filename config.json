@@ -339,6 +339,21 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "weighing-machine",
+        "name": "Weighing Machine",
+        "uuid": "963e1f07-fccb-4bd7-b27a-07762ea8d6fa",
+        "difficulty": 4,
+        "concepts": [
+          "getters-setters"
+        ],
+        "prerequisites": [
+          "classes",
+          "errors",
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1469,6 +1484,11 @@
       "uuid": "ec18bc68-6122-4c22-8e13-f2a0566578fe",
       "slug": "errors",
       "name": "Errors"
+    },
+    {
+      "uuid": "d1b09a56-d5ab-4736-8794-fbadb8a9a9f0",
+      "slug": "getters-setters",
+      "name": "Getters and Setters"
     }
   ],
   "key_features": [
