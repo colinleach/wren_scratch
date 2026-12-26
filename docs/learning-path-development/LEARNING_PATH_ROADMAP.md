@@ -150,7 +150,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Secret Agent* (`secret-agent`, existing story, from `swift/secret-agent`): generate combinations with functions that the caller gives
 - **Note**: the tasks that return a function belong to `closures`, so replace them with others that take one
 
-### `closures`
+### `closures` ✅
 
 - **Prerequisites**: `functions`
 - **Teaches**: functions that use the variables around them; returning a function; state that lasts between calls; each call making its own variables; using `this` and fields in a block

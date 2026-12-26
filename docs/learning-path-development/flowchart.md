@@ -75,6 +75,7 @@ loops -->|functions| functions["secret-agent"]
 style functions fill:#0f0
 
 functions -->|closures| closures["coordinate-transformation"]
+style closures fill:#0f0
 
 functions -->|sequences| sequences["cheese-club"]
 

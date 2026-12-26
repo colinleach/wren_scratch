@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A closure is a function that remembers the variables around it, even after the method that made it has ended."
+}

@@ -271,6 +271,19 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "coordinate-transformation",
+        "name": "Coordinate Transformation",
+        "uuid": "2f54e748-a2a3-4984-b3e2-995948d4bb34",
+        "difficulty": 5,
+        "concepts": [
+          "closures"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1376,6 +1389,11 @@
       "uuid": "9482d605-e368-4df3-80b8-16066a4e3a04",
       "slug": "functions",
       "name": "Functions"
+    },
+    {
+      "uuid": "16db1fa4-ce9a-49f1-b1a3-6b2e2ff5ad7c",
+      "slug": "closures",
+      "name": "Closures"
     }
   ],
   "key_features": [
