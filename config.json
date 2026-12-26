@@ -258,6 +258,19 @@
           "ranges"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secret-agent",
+        "name": "Secret Agent",
+        "uuid": "9895a153-d90d-41f8-b990-36b1e08a0cca",
+        "difficulty": 4,
+        "concepts": [
+          "functions"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1358,6 +1371,11 @@
       "uuid": "7f3c4670-c9f3-4ef5-8fc5-9788e0f7aab2",
       "slug": "randomness",
       "name": "Randomness"
+    },
+    {
+      "uuid": "9482d605-e368-4df3-80b8-16066a4e3a04",
+      "slug": "functions",
+      "name": "Functions"
     }
   ],
   "key_features": [

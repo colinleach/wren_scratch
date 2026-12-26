@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "secret-agent.wren"
+    ],
+    "test": [
+      "secret-agent.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "swift/secret-agent"
+  ],
+  "blurb": "Learn about functions by getting the plans out of the headquarters of UMBRA."
+}

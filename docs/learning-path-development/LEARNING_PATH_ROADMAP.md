@@ -143,7 +143,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `import "random" for Random`; `Random.new()`, also with a seed; `int`, `float`, `sample` and `shuffle`, and which ends are included
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): random planets, registry numbers and stardates
 
-### `functions`
+### `functions` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: `Fn.new` with a block; `call`; `arity`, and too few or too many arguments; the value of a short and a longer block; passing a function as an argument; block arguments; methods against functions

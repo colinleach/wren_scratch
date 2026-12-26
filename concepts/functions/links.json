@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/functions.html",
+    "description": "Functions, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/fn.html",
+    "description": "The Fn class"
+  }
+]

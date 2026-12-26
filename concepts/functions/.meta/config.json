@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A function is a value: it can be kept in a variable, passed to a method, and called with \".call()\"."
+}

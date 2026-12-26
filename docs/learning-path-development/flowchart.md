@@ -72,6 +72,7 @@ ranges -->|randomness| randomness["captains-log"]
 style randomness fill:#0f0
 
 loops -->|functions| functions["secret-agent"]
+style functions fill:#0f0
 
 functions -->|closures| closures["coordinate-transformation"]
 
