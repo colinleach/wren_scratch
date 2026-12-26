@@ -113,6 +113,7 @@ style operator-overloading fill:#0f0
 
 inheritance -->|custom-sequences| custom-sequences["lucas-numbers"]
 sequences -->|custom-sequences| custom-sequences["lucas-numbers"]
+style custom-sequences fill:#0f0
 
 errors -->|fibers| fibers["plane-tickets"]
 maps -->|fibers| fibers["plane-tickets"]

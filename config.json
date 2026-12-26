@@ -408,6 +408,20 @@
           "errors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lucas-numbers",
+        "name": "Lucas Numbers",
+        "uuid": "30916158-dd3f-47e0-b525-1502b0b5a1ea",
+        "difficulty": 6,
+        "concepts": [
+          "custom-sequences"
+        ],
+        "prerequisites": [
+          "inheritance",
+          "sequences"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1563,6 +1577,11 @@
       "uuid": "c3020c82-06bc-4daa-9ea7-b87eff1094ec",
       "slug": "operator-overloading",
       "name": "Operator Overloading"
+    },
+    {
+      "uuid": "612aa5e6-f5f3-4616-925a-1a4aef4094f3",
+      "slug": "custom-sequences",
+      "name": "Custom Sequences"
     }
   ],
   "key_features": [

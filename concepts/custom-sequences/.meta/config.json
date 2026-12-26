@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A class with the methods \"iterate\" and \"iteratorValue\" works in a \"for\" loop. If it extends \"Sequence\", it has \"map\", \"take\" and the others too."
+}

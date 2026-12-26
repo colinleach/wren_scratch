@@ -214,7 +214,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: operators as methods; `+`, `-`, `*` and `/`; `<` and `>`; `==` and `!=`; operators with no argument, such as `-`; that only the left side decides
 - **Concept Exercise**: *Hyperia Forex* (`hyperia-forex`, existing story, from `csharp/hyperia-forex`): amounts of money in two currencies
 
-### `custom-sequences`
+### `custom-sequences` ✅
 
 - **Prerequisites**: `inheritance`, `sequences`
 - **Teaches**: `iterate` and `iteratorValue`, and what `for` does with them; extending `Sequence` to get `map`, `take` and the rest; sequences without an end

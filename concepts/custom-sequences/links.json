@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/control-flow.html#the-iterator-protocol",
+    "description": "The iterator protocol, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/sequence.html",
+    "description": "The Sequence class"
+  }
+]
