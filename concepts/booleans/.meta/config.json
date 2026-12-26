@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Booleans are the values \"true\" and \"false\", which the operators \"!\", \"&&\" and \"||\" combine."
+}

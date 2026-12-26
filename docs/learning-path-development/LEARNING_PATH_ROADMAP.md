@@ -42,7 +42,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): the bake time as a static getter, then the remaining, preparation and total times
 - **Note**: explain `name` against `name()` here, since the first task is a getter
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: `true` and `false`; `!`, `&&` and `||`, with their precedence and short circuits

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wren.io/values.html#booleans",
+    "description": "Booleans, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/control-flow.html#logical-operators",
+    "description": "Logical Operators, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/bool.html",
+    "description": "The Bool class"
+  }
+]
