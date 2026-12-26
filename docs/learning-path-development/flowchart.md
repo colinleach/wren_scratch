@@ -105,6 +105,7 @@ style inheritance fill:#0f0
 
 inheritance -->|type-checking| type-checking["recycling-robot"]
 maps -->|type-checking| type-checking["recycling-robot"]
+style type-checking fill:#0f0
 
 type-checking -->|operator-overloading| operator-overloading["hyperia-forex"]
 errors -->|operator-overloading| operator-overloading["hyperia-forex"]

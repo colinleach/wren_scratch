@@ -201,7 +201,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `class A is B`; `super` in constructors and methods; overriding, also of `toString`; fields staying private to their class; one parent only, and `Object` at the top; static methods not being inherited; which built-in classes cannot be extended
 - **Concept Exercise**: *Wizards and Warriors* (`wizards-and-warriors`, existing story, from `csharp/wizards-and-warriors`): characters who attack in their own ways
 
-### `type-checking`
+### `type-checking` ✅
 
 - **Prerequisites**: `inheritance`, `maps`
 - **Teaches**: `is`, also with a parent class; `type`; types as values; `Num.fromString` giving `null`; `isInteger`, `isNan` and `isInfinity`; when to call a method without checking first

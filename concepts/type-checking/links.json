@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/values.html",
+    "description": "Values, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/object.html",
+    "description": "The Object class, with is and type"
+  }
+]

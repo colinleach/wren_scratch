@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "The operator \"is\" tells whether a value belongs to a class or one of its subclasses, and the getter \"type\" gives its class."
+}

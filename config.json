@@ -380,6 +380,20 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "recycling-robot",
+        "name": "Recycling Robot",
+        "uuid": "99e9ca01-5f01-4762-836e-b49bf4227f2d",
+        "difficulty": 4,
+        "concepts": [
+          "type-checking"
+        ],
+        "prerequisites": [
+          "inheritance",
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1525,6 +1539,11 @@
       "uuid": "2d474be3-9fd1-46eb-96a2-6237332462a7",
       "slug": "inheritance",
       "name": "Inheritance"
+    },
+    {
+      "uuid": "27c7f4bc-b58a-48b7-9c97-7b906e7bfd7e",
+      "slug": "type-checking",
+      "name": "Type Checking"
     }
   ],
   "key_features": [

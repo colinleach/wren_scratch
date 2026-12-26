@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "recycling-robot.wren"
+    ],
+    "test": [
+      "recycling-robot.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "javascript/recycling-robot"
+  ],
+  "blurb": "Learn about type checking by sorting what comes along a conveyor belt."
+}
