@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "log-levels.wren"
+    ],
+    "test": [
+      "log-levels.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "julia/log-levels"
+  ],
+  "blurb": "Learn about the methods of strings by processing the lines of a log."
+}

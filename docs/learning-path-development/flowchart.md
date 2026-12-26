@@ -52,6 +52,7 @@ strings -->|ranges| ranges["chess-game"]
 style ranges fill:#0f0
 
 ranges -->|string-methods| string-methods["log-levels"]
+style string-methods fill:#0f0
 
 ranges -->|loops| loops["bird-watcher"]
 

@@ -106,7 +106,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Chess Game* (`chess-game`, existing story, from `ruby/chess-game`): valid squares, nicknames and moves
 - **Note**: ranges are of numbers only, so the files `A` to `H` need another form, such as a string; leave out the change to upper case
 
-### `string-methods`
+### `string-methods` ✅
 
 - **Prerequisites**: `ranges`
 - **Teaches**: `indexOf`, `contains`, `startsWith` and `endsWith`; `replace`; `trim` and its variants; `split`; strings never changing; that there is no change of case, and no order with `<`

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Strings have methods to search in them, to trim and split them, and to replace parts of them."
+}

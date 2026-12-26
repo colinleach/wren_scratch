@@ -178,6 +178,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "log-levels",
+        "name": "Log Levels",
+        "uuid": "3de23436-e6b1-4e4e-b60a-721fa92f9522",
+        "difficulty": 2,
+        "concepts": [
+          "string-methods"
+        ],
+        "prerequisites": [
+          "ranges"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1248,6 +1261,11 @@
       "uuid": "a4cbdbea-1a48-4ed0-a5e6-2cd13a54f79c",
       "slug": "ranges",
       "name": "Ranges"
+    },
+    {
+      "uuid": "eb57b564-415a-4ed4-a71d-928531d6842c",
+      "slug": "string-methods",
+      "name": "String Methods"
     }
   ],
   "key_features": [
