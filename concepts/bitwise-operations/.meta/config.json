@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Bitwise operators work on the separate bits of a number. In Wren, they use 32 bits, without a sign."
+}

@@ -55,7 +55,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `Num`, the only number type; `/` always giving a fraction; `%` and its sign; `floor`, `ceil`, `round`, `truncate`, `abs`, `min`, `max` and `pow`; how a minus sign combines with a method call; how numbers print; limits of precision
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): exchange money, and count notes and what is left over
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: `&`, `|`, `^`, `~`, `<<` and `>>` on unsigned 32-bit integers; hexadecimal literals; masks

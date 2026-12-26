@@ -70,6 +70,19 @@
           "basics"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "60e78cf0-1310-48e1-9a12-cccd2776f45d",
+        "difficulty": 3,
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1100,6 +1113,11 @@
       "uuid": "00799f5f-63e1-48a5-b2d1-5b7986e780fc",
       "slug": "numbers",
       "name": "Numbers"
+    },
+    {
+      "uuid": "cdedd4d5-30b4-4d60-9539-fd3064d6f92d",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [

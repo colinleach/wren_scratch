@@ -24,6 +24,7 @@ basics -->|numbers| numbers["currency-exchange"]
 style numbers fill:#0f0
 
 numbers -->|bitwise-operations| bitwise-operations["secrets"]
+style bitwise-operations fill:#0f0
 
 booleans -->|conditionals| conditionals["cars-assemble"]
 numbers -->|conditionals| conditionals["cars-assemble"]
