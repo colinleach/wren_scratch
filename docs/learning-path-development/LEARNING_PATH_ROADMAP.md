@@ -87,7 +87,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `construct`, and that a class without one cannot be made; constructors with different names; fields that start with `_`, are private, and start as `null`; instance methods and getters; methods that change a field; `this`
 - **Concept Exercise**: *Need for Speed* (`need-for-speed`, existing story, from `java/need-for-speed`): remote-controlled cars with a battery, a `nitro` constructor, and a race track
 
-### `lists`
+### `lists` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: list literals; `[i]`, also with a negative index, and the error for one out of bounds; changing an item; `add`, `insert`, `removeAt`, `remove`, `count`, `isEmpty`, `contains` and `indexOf`; `+` and `*`; `List.filled`; lists being shared, not copied; `==` comparing identity

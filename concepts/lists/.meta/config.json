@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A list holds any number of values in order. Items are found by their position, and can be changed, added and removed."
+}

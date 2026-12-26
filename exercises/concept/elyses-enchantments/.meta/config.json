@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "elyses-enchantments.wren"
+    ],
+    "test": [
+      "elyses-enchantments.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "julia/elyses-enchantments"
+  ],
+  "blurb": "Learn about lists by helping Elyse with her card tricks."
+}

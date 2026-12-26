@@ -137,6 +137,19 @@
           "null"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "029b1551-08f9-4f37-a44b-e022c293eab0",
+        "difficulty": 2,
+        "concepts": [
+          "lists"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1192,6 +1205,11 @@
       "uuid": "b57fe4cf-3971-486c-baba-a8926ed2ec69",
       "slug": "classes",
       "name": "Classes"
+    },
+    {
+      "uuid": "e620500b-1d77-4391-ba8c-4cb23cb45e03",
+      "slug": "lists",
+      "name": "Lists"
     }
   ],
   "key_features": [
