@@ -90,6 +90,7 @@ code-points -->|sorting| sorting["ordering-ordeal"]
 style sorting fill:#0f0
 
 functions -->|errors| errors["factory-sensors"]
+style errors fill:#0f0
 
 classes -->|getters-setters| getters-setters["weighing-machine"]
 errors -->|getters-setters| getters-setters["weighing-machine"]

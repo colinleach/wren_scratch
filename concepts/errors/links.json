@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/error-handling.html",
+    "description": "Error Handling, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/fiber.html",
+    "description": "The Fiber class"
+  }
+]

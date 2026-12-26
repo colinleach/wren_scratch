@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "\"Fiber.abort\" stops a program with an error. Code that runs in a fiber of its own can fail without stopping the rest."
+}

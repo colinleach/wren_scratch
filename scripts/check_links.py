@@ -47,7 +47,7 @@ def main():
             text = path.read_text()
             defined = dict(DEFINITION.findall(text))
             prose = re.sub(r"```.*?```|`[^`\n]*`", "", DEFINITION.sub("", text), flags=re.DOTALL)
-            used = set(re.findall(r"\]\[([a-z0-9-]+)\]", text))
+            used = set(re.findall(r"\]\[([a-z0-9-]+)\]", prose))
             problems += [f"{path}: [{label}] is not defined" for label in sorted(used - defined.keys())]
             problems += [f"{path}: [{label}] is not used" for label in sorted(defined.keys() - used)]
             problems += [f"{path}: inline link {url}" for url in re.findall(r"\]\((http[^)]+)\)", prose)]

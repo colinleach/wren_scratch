@@ -175,7 +175,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Ordering Ordeal* (`ordering-ordeal`, existing story, from `julia/ordering-ordeal`): put orders for turtle quilts in order
 - **Note**: no change of case, and no sorting by name with `<`
 
-### `errors`
+### `errors` ✅
 
 - **Prerequisites**: `functions`
 - **Teaches**: `Fiber.abort` with a message; errors that Wren raises; `Fiber.new { ... }.try()` and `error`; telling a result from an error; passing an error on; no kinds of errors, only values

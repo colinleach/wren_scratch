@@ -326,6 +326,19 @@
           "code-points"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "factory-sensors",
+        "name": "Factory Sensors",
+        "uuid": "a1d7cbff-df05-4aa9-a30d-f880dba95067",
+        "difficulty": 4,
+        "concepts": [
+          "errors"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1451,6 +1464,11 @@
       "uuid": "a5a3d566-ab2f-4cbe-a02d-888c55c09a86",
       "slug": "sorting",
       "name": "Sorting"
+    },
+    {
+      "uuid": "ec18bc68-6122-4c22-8e13-f2a0566578fe",
+      "slug": "errors",
+      "name": "Errors"
     }
   ],
   "key_features": [
