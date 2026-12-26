@@ -394,6 +394,20 @@
           "maps"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "hyperia-forex",
+        "name": "Hyperia Forex",
+        "uuid": "149351f6-09a4-4401-8886-233f4633839a",
+        "difficulty": 5,
+        "concepts": [
+          "operator-overloading"
+        ],
+        "prerequisites": [
+          "type-checking",
+          "errors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1544,6 +1558,11 @@
       "uuid": "27c7f4bc-b58a-48b7-9c97-7b906e7bfd7e",
       "slug": "type-checking",
       "name": "Type Checking"
+    },
+    {
+      "uuid": "c3020c82-06bc-4daa-9ea7-b87eff1094ec",
+      "slug": "operator-overloading",
+      "name": "Operator Overloading"
     }
   ],
   "key_features": [

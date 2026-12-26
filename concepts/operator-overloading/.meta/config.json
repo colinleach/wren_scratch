@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Operators such as \"+\" and \"==\" are methods, so a class can define what they mean for its objects."
+}

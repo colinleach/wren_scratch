@@ -109,6 +109,7 @@ style type-checking fill:#0f0
 
 type-checking -->|operator-overloading| operator-overloading["hyperia-forex"]
 errors -->|operator-overloading| operator-overloading["hyperia-forex"]
+style operator-overloading fill:#0f0
 
 inheritance -->|custom-sequences| custom-sequences["lucas-numbers"]
 sequences -->|custom-sequences| custom-sequences["lucas-numbers"]

@@ -208,7 +208,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Concept Exercise**: *Recycling Robot* (`recycling-robot`, existing story, from `javascript/recycling-robot`): sort what comes along a conveyor belt
 - **Note**: Wren cannot ask an object which fields it has, so use classes for the products
 
-### `operator-overloading`
+### `operator-overloading` ✅
 
 - **Prerequisites**: `type-checking`, `errors`
 - **Teaches**: operators as methods; `+`, `-`, `*` and `/`; `<` and `>`; `==` and `!=`; operators with no argument, such as `-`; that only the left side decides

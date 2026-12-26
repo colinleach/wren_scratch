@@ -84,6 +84,10 @@ All of these were checked with `wrenc`. They matter in docs, exemplars and tests
 - `name` and `name()` are different methods, and neither stands in for the other: "String does not implement 'count()'."
   Methods with different numbers of parameters are different methods too.
 - Calling a function with too few arguments is an error, but extra ones are ignored. `f(1)` does not work: use `f.call(1)`.
+- `super(...)` in a constructor calls the parent's constructor of the same name: in `construct nitro()`, `super(2)` looks for `nitro(_)`, not `new(_)`.
+- A class that defines `==` must define `!=` as well: otherwise `!=` still compares identity, and `a == b` and `a != b` can both be `true`.
+- `Random.new()` takes its seed from the time in whole seconds, so generators made within the same second give the same numbers: make one for the whole file.
+- `sort` is not stable, and its function must be a strict comparison that returns a boolean.
 - Fields (`_x`) belong to the class that uses them, so a subclass cannot see them. A field that was never set is `null`.
   Static methods cannot use them, but they can use static fields (`__x`).
 - `construct new() {}` is needed even when it does nothing: without it, a class has no `new()`.
