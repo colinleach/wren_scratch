@@ -83,6 +83,7 @@ style sequences fill:#0f0
 
 sequences -->|reduce| reduce["librarians-ledger"]
 maps -->|reduce| reduce["librarians-ledger"]
+style reduce fill:#0f0
 
 functions -->|sorting| sorting["ordering-ordeal"]
 

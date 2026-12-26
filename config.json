@@ -298,6 +298,20 @@
           "string-methods"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "librarians-ledger",
+        "name": "Librarian's Ledger",
+        "uuid": "ac234919-2d38-40e7-9314-13ba869fab3e",
+        "difficulty": 4,
+        "concepts": [
+          "reduce"
+        ],
+        "prerequisites": [
+          "sequences",
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1413,6 +1427,11 @@
       "uuid": "24ecf85f-9fab-49ac-bccd-ea71d69d10c6",
       "slug": "sequences",
       "name": "Sequences"
+    },
+    {
+      "uuid": "78d10fc5-c1c1-4ab2-9e8c-1693ad9bf5d5",
+      "slug": "reduce",
+      "name": "Reduce"
     }
   ],
   "key_features": [

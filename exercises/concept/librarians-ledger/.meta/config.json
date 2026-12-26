@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "librarians-ledger.wren"
+    ],
+    "test": [
+      "librarians-ledger.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "factor/librarians-ledger"
+  ],
+  "blurb": "Learn about reduce by looking after the accounts of a library."
+}

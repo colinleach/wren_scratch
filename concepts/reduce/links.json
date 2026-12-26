@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://wren.io/modules/core/sequence.html#reduce(function)",
+    "description": "Sequence.reduce, in the Wren documentation"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Fold_(higher-order_function)",
+    "description": "Folds, on Wikipedia"
+  }
+]
