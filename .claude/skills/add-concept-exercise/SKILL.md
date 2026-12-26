@@ -86,8 +86,7 @@ In `exercises/concept/<slug>/`:
 - `.meta/design.md`: the sections Goal, Learning objectives, Out of scope, Concepts, Prerequisites.
 - `.meta/config.json`: `authors`, `contributors` if there are any, `files` (`solution`, `test` and `exemplar`), `forked_from` if adapted from another track, and `blurb`, in that order.
 
-The entry in `exercises.concept[]` of `config.json` has `slug`, `name`, `uuid`, `difficulty`, `concepts`, `prerequisites` and `"status": "wip"`, in syllabus order.
-The script writes `"difficulty": 1`; change it where the exercise is harder.
+The entry in `exercises.concept[]` of `config.json` has `slug`, `name`, `uuid`, `concepts`, `prerequisites` and `"status": "wip"`, in syllabus order.
 
 ## Verify
 

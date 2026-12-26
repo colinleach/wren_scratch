@@ -71,7 +71,7 @@ def main():
     write(".meta/config.json", json.dumps(meta, indent=2, ensure_ascii=False) + "\n")
 
     uuid = subprocess.run(["bin/configlet", "uuid"], capture_output=True, text=True, check=True).stdout.strip()
-    exercises.append({"slug": slug, "name": name, "uuid": uuid, "difficulty": 1, "concepts": [concept],
+    exercises.append({"slug": slug, "name": name, "uuid": uuid, "concepts": [concept],
                       "prerequisites": prerequisites, "status": "wip"})
     # In the roadmap's order; exercises that are not part of it, such as deprecated ones, go last.
     exercises.sort(key=lambda e: order.index(e["concepts"][0]) if e["concepts"] and e["concepts"][0] in order
