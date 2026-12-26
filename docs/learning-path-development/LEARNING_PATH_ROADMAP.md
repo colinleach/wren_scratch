@@ -188,7 +188,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: setters, `name=(value)`; getters that calculate; checking a value before it is stored; leaving out a setter; subscripts, `[i]` and `[i]=(value)`
 - **Concept Exercise**: *Weighing Machine* (`weighing-machine`, existing story, from `csharp/weighing-machine`): a scale with a precision, a tare and a checked weight
 
-### `static-fields`
+### `static-fields` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: static fields that start with `__`; that all instances share them; static methods that change them; that they start as `null`; variables at the top level of a file, and why they need a capital letter

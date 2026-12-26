@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A static field, with two underscores, belongs to the class itself, so all its objects share it."
+}

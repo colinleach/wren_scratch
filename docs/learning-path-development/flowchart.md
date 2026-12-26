@@ -98,6 +98,7 @@ maps -->|getters-setters| getters-setters["weighing-machine"]
 style getters-setters fill:#0f0
 
 classes -->|static-fields| static-fields["camp-badges"]
+style static-fields fill:#0f0
 
 classes -->|inheritance| inheritance["wizards-and-warriors"]
 

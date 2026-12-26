@@ -354,6 +354,19 @@
           "maps"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "camp-badges",
+        "name": "Camp Badges",
+        "uuid": "e71a92ae-99bd-4551-b8bb-72fd956cc9c6",
+        "difficulty": 4,
+        "concepts": [
+          "static-fields"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1489,6 +1502,11 @@
       "uuid": "d1b09a56-d5ab-4736-8794-fbadb8a9a9f0",
       "slug": "getters-setters",
       "name": "Getters and Setters"
+    },
+    {
+      "uuid": "d3f24f9f-468d-4926-aa3b-bffd99e2118a",
+      "slug": "static-fields",
+      "name": "Static Fields"
     }
   ],
   "key_features": [

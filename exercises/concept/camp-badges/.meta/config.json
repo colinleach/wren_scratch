@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "camp-badges.wren"
+    ],
+    "test": [
+      "camp-badges.spec.wren"
+    ],
+    "exemplar": [
+      ".meta/exemplar.wren"
+    ]
+  },
+  "forked_from": [
+    "sather/camp-badges"
+  ],
+  "blurb": "Learn about static fields by handing out badges at a mystery camp."
+}
