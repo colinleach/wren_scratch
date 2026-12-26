@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://wren.io/values.html#strings",
+    "description": "Strings, in the Wren guide"
+  },
+  {
+    "url": "https://wren.io/modules/core/string.html",
+    "description": "The String class"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Unicode",
+    "description": "Unicode, on Wikipedia"
+  }
+]

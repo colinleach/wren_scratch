@@ -131,7 +131,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: base and recursive cases; static methods that call themselves; recursion against a loop; helper methods with an accumulator
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `../d_scratch/exercises/concept/pipers-pie`): factorials, double factorials and an approximation of pi
 
-### `code-points`
+### `code-points` ✅
 
 - **Prerequisites**: `loops`, `string-methods`
 - **Teaches**: characters as strings of one code point; `codePoints` and `bytes`; `String.fromCodePoint`; comparing and changing code points, for example to change case; `count` against the positions of bytes

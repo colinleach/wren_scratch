@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Every character has a number in Unicode, its code point. With code points, characters can be compared and changed."
+}

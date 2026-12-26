@@ -231,6 +231,20 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "0b39438b-d65e-4107-920a-a8c2b6210d8e",
+        "difficulty": 4,
+        "concepts": [
+          "code-points"
+        ],
+        "prerequisites": [
+          "loops",
+          "string-methods"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1321,6 +1335,11 @@
       "uuid": "fb2ab075-076b-4f7a-8f65-bc94e8e63c1e",
       "slug": "recursion",
       "name": "Recursion"
+    },
+    {
+      "uuid": "fe0b98bf-56de-400d-8fc1-2bff23330ddf",
+      "slug": "code-points",
+      "name": "Code Points"
     }
   ],
   "key_features": [
