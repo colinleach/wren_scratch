@@ -27,4 +27,6 @@ Teach the `errors` concept: raising errors, and catching them with a fiber.
 
 - The original writes to a log, and tells errors apart by their types.
   Here, the reports are strings, and the messages tell the errors apart.
+- In task 5, the message that is passed on starts with "call an engineer: ", since a solution that never catches the error would pass if the message stayed the same.
+- The last test takes the expected message from task 2, since it depends on the operator that the student compares with.
 - The stub itself uses `Fiber.abort`, so students have seen it since the first exercise.

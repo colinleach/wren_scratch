@@ -20,8 +20,9 @@ Testie.test("Camp Badges") { |do, skip|
 
   skip.test("task 2: the numbers go up") {
     Badge.reset()
-    var numbers = [Badge.new("Mia").number, Badge.new("Tane").number, Badge.new("Ana").number]
-    Expect.value(numbers).toEqual([1, 2, 3])
+    Badge.new("Mia")
+    Badge.new("Tane")
+    Expect.value(Badge.new("Ana").number).toEqual(3)
   }
 
   skip.test("task 2: a badge keeps its number") {

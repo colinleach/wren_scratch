@@ -59,6 +59,7 @@ mia.label // => Lake Eildon #1 Mia
 
 Complete the getter `isLatest`.
 It returns `true` if the badge is the one that was handed out last, and `false` if not.
+You do not have to think about badges from before a reset.
 
 ```wren
 mia.isLatest // => false

@@ -1,6 +1,6 @@
 # Introduction
 
-Lists, ranges, strings and maps have something in common: a `for` loop can go through them.
+Lists, ranges and strings have something in common: a `for` loop can go through them.
 They are all *sequences*, and share a set of methods.
 Many of these take a block argument, and call it for each item, so that you do not have to write the loop.
 
@@ -11,8 +11,6 @@ Many of these take a block argument, and call it for each item, so that you do n
 ```wren
 [1, 2, 3].map {|n| n * 10 }.toList // => [10, 20, 30]
 ```
-
-(This method has nothing to do with the class `Map`.)
 
 ## Choosing items
 

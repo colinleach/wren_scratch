@@ -74,10 +74,10 @@ It checks the temperature with your method from task 2:
 
 - If the check passes, return `"keep going"`.
 - If the sensor is broken, return `"replace the sensor"`.
-- If there is any other error, pass it on, by aborting with the same message.
+- If there is any other error, pass it on, by aborting with `"call an engineer: "` followed by its message.
 
 ```wren
 FactorySensors.temperatureAction(450) // => keep going
 FactorySensors.temperatureAction(null) // => replace the sensor
-FactorySensors.temperatureAction(800) // Error: overheating detected: 800 °C
+FactorySensors.temperatureAction(800) // Error: call an engineer: overheating detected: 800 °C
 ```

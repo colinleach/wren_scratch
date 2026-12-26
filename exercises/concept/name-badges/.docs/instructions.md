@@ -34,7 +34,7 @@ NameBadges.idLabel(null) + "Robert" // => Robert
 ## 3. Print a badge
 
 Complete the method `printNameBadge(id, name, department)`.
-It returns the whole text of a badge, such as `"[67] - Katherine Williams - Procurement"`.
+It returns the whole text of a badge, such as `"[67] - Katherine Williams - Procurement"`, and does not print anything itself.
 The ID, the department, or both may be `null`, but there is always a name.
 
 ```wren

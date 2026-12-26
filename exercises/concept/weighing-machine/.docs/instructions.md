@@ -48,7 +48,7 @@ machine.tareAdjustment // => 10
 
 Complete the getter `displayWeight`.
 It returns a string with the weight after the tare adjustment, rounded to the precision of the machine, followed by a space and `kg`.
-Decimals that are 0 do not have to be shown.
+Decimals that are 0 at the end are not shown: `55 kg`, not `55.000 kg`.
 
 ```wren
 machine.displayWeight // => 50.567 kg

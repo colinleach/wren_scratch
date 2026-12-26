@@ -45,7 +45,8 @@ Testie.test("Factory Sensors") { |do, skip|
   }
 
   skip.test("task 3: the result and the error look alike") {
-    Expect.value(FactorySensors.report(Fn.new { "no fire" }) + FactorySensors.report(Fn.new { Fiber.abort("no fire") })).toEqual("INFO: no fireERROR: no fire")
+    var reports = [FactorySensors.report(Fn.new { "no fire" }), FactorySensors.report(Fn.new { Fiber.abort("no fire") })]
+    Expect.value(reports).toEqual(["INFO: no fire", "ERROR: no fire"])
   }
 
   skip.test("task 3: an error that Wren raises") {
@@ -75,12 +76,15 @@ Testie.test("Factory Sensors") { |do, skip|
   skip.test("task 5: overheating is passed on") {
     Expect.that {
       FactorySensors.temperatureAction(800)
-    }.toAbortWith("overheating detected: 800 °C")
+    }.toAbortWith("call an engineer: overheating detected: 800 °C")
   }
 
   skip.test("task 5: an unexpected error is passed on") {
+    // The message depends on how task 2 compares the numbers
+    var check = Fiber.new { FactorySensors.temperatureCheck("hot") }
+    check.try()
     Expect.that {
       FactorySensors.temperatureAction("hot")
-    }.toAbortWith("String does not implement '>(_)'.")
+    }.toAbortWith("call an engineer: %(check.error)")
   }
 }

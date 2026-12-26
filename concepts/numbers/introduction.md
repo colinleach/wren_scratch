@@ -40,6 +40,8 @@ These are getters, so they have no parentheses:
 | `ceil`  | the nearest whole number above      |
 | `round` | the nearest whole number either way |
 
+A number that is already whole stays as it is.
+
 ```wren
 var price = 3.75
 price.floor // => 3
@@ -55,6 +57,18 @@ To round the result of a calculation, put parentheses around the whole of it:
 ```
 
 Without them, only the `2` is rounded.
+
+## The smaller, the larger, and powers
+
+These methods take another number, in parentheses:
+
+```wren
+7.min(3) // => 3
+7.max(3) // => 7
+10.pow(2) // => 100
+```
+
+`min` gives the smaller of the two numbers, `max` gives the larger, and `pow` raises the first to the power of the second.
 
 ## Percentages
 

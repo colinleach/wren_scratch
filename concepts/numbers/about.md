@@ -61,7 +61,7 @@ Dividing by zero is not an error:
 ```
 
 `nan` stands for "not a number".
-Any calculation with it gives `nan` again.
+Arithmetic with it gives `nan` again.
 
 ## Getters and methods
 

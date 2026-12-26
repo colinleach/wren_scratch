@@ -82,7 +82,7 @@ CurrencyExchange.getLeftoverOfBills(127.5, 20) // => 7.5
 ## 6. Calculate the value after exchange
 
 The booth charges a fee, called the *spread*, by making the exchange rate higher.
-The spread is a whole number of percent of the exchange rate.
+The spread is a percentage of the exchange rate, given as a whole number.
 
 For example, with a rate of 1.20 and a spread of 10, the fee is 10 percent of 1.20, which is 0.12, so the rate that you pay is 1.32.
 

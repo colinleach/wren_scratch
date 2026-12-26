@@ -33,10 +33,10 @@ This is called *interpolation*:
 
 ```wren
 class Hotel {
-  static key(name, floor) { "%(name) sleeps on floor %(floor), above floor %(floor - 1)." }
+  static describe(name, floor) { "%(name) sleeps on floor %(floor), above floor %(floor - 1)." }
 }
 
-Hotel.key("Ana", 3) // => Ana sleeps on floor 3, above floor 2.
+Hotel.describe("Ana", 3) // => Ana sleeps on floor 3, above floor 2.
 ```
 
 It is usually easier to read than a row of `+`.

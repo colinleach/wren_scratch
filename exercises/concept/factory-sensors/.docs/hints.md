@@ -28,7 +28,7 @@
 ## 5. Decide what to do
 
 - Catch the error as in task 3.
-- The error is a string, which can be compared with `==`.
+- The error is a string, which can be compared with `==`, or put into a longer string.
 - Do not forget the errors that you do not know about.
 
 [concept-errors]: https://exercism.org/tracks/wren/concepts/errors

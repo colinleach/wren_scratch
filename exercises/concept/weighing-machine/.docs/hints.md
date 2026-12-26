@@ -25,7 +25,7 @@
 - This getter has no field of its own, but works out its value.
 - To round to 2 decimals, multiply by 100, round, and divide by 100.
   For 3 decimals, use 1000, so the number depends on the precision.
-- Numbers have a method for [powers][ref-core-num].
+- The [Numbers concept][concept-numbers] shows a method for powers.
 
 ## 5. Store weights under a name
 
@@ -36,5 +36,5 @@
 [concept-classes]: https://exercism.org/tracks/wren/concepts/classes
 [concept-errors]: https://exercism.org/tracks/wren/concepts/errors
 [concept-getters-setters]: https://exercism.org/tracks/wren/concepts/getters-setters
-[ref-core-num]: https://wren.io/modules/core/num.html
+[concept-numbers]: https://exercism.org/tracks/wren/concepts/numbers
 [ref-guide-setters]: https://wren.io/classes.html#setters

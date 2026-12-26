@@ -23,7 +23,7 @@ class WeighingMachine {
 
   displayWeight {
     var factor = 10.pow(_precision)
-    var shown = ((_weight - _tareAdjustment) * factor).round / factor
+    var shown = ((_weight - _tareAdjustment) * factor).round / factor + 0 // turns -0 into 0
     return "%(shown) kg"
   }
 

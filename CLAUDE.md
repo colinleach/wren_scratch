@@ -112,7 +112,7 @@ All of these were checked with `wrenc`. They matter in docs, exemplars and tests
 - A second `var` for the same name at the top level of a file is an error, but a nested block may hide an outer name.
 - There is no `++`, `+=`, `switch` or `??`. `if (a = b)` is allowed, and assigns.
 - Errors are caught with a fiber: `var error = Fiber.new { ... }.try()`. If nothing went wrong, `try()` gives the fiber's own result, so check `fiber.error`.
-  `Fiber.abort(null)` does nothing but end the fiber, with no error.
+  `Fiber.abort(null)` does nothing at all: it is no error, and the code after it runs.
 
 ## Exercise layout
 

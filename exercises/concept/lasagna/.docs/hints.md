@@ -5,6 +5,7 @@
 - The Wren guide has pages about [classes][ref-guide-classes] and [variables][ref-guide-variables].
 - The [Basics concept][concept-basics] shows how to write the body of a method, and how to call another method.
 - If a test received `null`, look at where the [line breaks][ref-guide-blocks] are in the method, and whether it needs `return`.
+- A message such as `Null does not implement '-(_)'.` often means that `return` is missing in another method, which this one calls.
 
 ## 1. Define the expected oven time in minutes
 

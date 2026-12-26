@@ -8,13 +8,13 @@ class LibrariansLedger {
   }
 
   static largestEntry(entries) {
-    if (entries.isEmpty) return null
+    if (entries.count == 0) return null
     return entries.reduce {|largest, entry| largest.max(entry) }
   }
 
   static runningBalance(opening, entries) {
     return entries.reduce([]) {|balances, entry|
-      var previous = balances.isEmpty ? opening : balances[-1]
+      var previous = balances.count == 0 ? opening : balances[-1]
       balances.add(previous + entry)
       return balances
     }

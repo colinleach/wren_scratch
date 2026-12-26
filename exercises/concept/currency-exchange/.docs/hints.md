@@ -4,6 +4,7 @@
 
 - The [Numbers concept][concept-numbers] shows the operators, and how to round.
 - The Wren documentation lists everything that a [number][ref-core-num] can do.
+- `foreign` is a reserved word in Wren, so it cannot be the name of a variable.
 - One method can call another, as the [Basics concept][concept-basics] shows.
 
 ## 1. Estimate the value after exchange
@@ -30,7 +31,7 @@
 
 ## 6. Calculate the value after exchange
 
-- Work it out in steps, with a [variable][ref-guide-variables] for each one: the rate that includes the fee, the foreign money that you get, and the number of bills.
+- Work it out in steps, with a [variable][ref-guide-variables] for each one: the rate that includes the fee, the amount of money that you get, and the number of bills.
 - The methods from the earlier tasks do most of the work.
 
 [concept-basics]: https://exercism.org/tracks/wren/concepts/basics

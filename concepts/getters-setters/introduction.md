@@ -59,13 +59,22 @@ class SafeHeater {
     if (value > 30) Fiber.abort("too hot")
     _degrees = value
   }
+
+  warmer() {
+    degrees = degrees + 1
+  }
 }
 
 var safe = SafeHeater.new()
 safe.degrees = 25
 safe.degrees // => 25
+safe.warmer()
+safe.degrees // => 26
 safe.degrees = 90 // Error: too hot
 ```
+
+Methods of the class can use the setter too, as `warmer` does.
+There is no variable called `degrees` in that method, so `degrees = degrees + 1` calls the setter, and the new value is checked as well.
 
 ## Getters that calculate
 

@@ -9,7 +9,7 @@ var nickname = null
 nickname // => null
 ```
 
-It is what you get from a variable without a first value, and from a method that ends without `return`.
+It is what you get from a variable without a first value, and from a method with a body on several lines that ends without `return`.
 
 `null` is not the same as `0` or an empty string, and it does not have their methods:
 

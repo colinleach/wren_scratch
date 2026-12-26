@@ -48,6 +48,10 @@ Testie.test("Ordering Ordeal") { |do, skip|
     Expect.value(OrderingOrdeal.comesBefore("Ben", "Ana")).toEqual(false)
   }
 
+  skip.test("task 4: capital letters come before small ones") {
+    Expect.value(OrderingOrdeal.comesBefore("Zoe", "anna")).toEqual(true)
+  }
+
   skip.test("task 4: a later letter is different") {
     Expect.value(OrderingOrdeal.comesBefore("Marla", "Maria")).toEqual(false)
   }

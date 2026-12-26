@@ -28,6 +28,6 @@ class FactorySensors {
     fiber.try()
     if (fiber.error == null) return "keep going"
     if (fiber.error == "sensor is broken") return "replace the sensor"
-    Fiber.abort(fiber.error)
+    Fiber.abort("call an engineer: %(fiber.error)")
   }
 }

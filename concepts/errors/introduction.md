@@ -78,7 +78,9 @@ Fiber.new { [1, 2][5] }.try() // => Subscript out of bounds.
 ## Passing an error on
 
 `try()` catches every error, also those that you did not expect.
-If you can only deal with some of them, abort again with the message of the others, so that they are not lost:
+If you can only deal with some of them, abort again with the message of the others, so that they are not lost.
+The new message can also say more than the old one.
+This example keeps the message as it is:
 
 ```wren
 class Backup {

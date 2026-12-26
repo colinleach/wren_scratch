@@ -21,7 +21,8 @@ The value in parentheses is the first result, and is also the answer for an empt
 
 ### Without a first value
 
-If the first value is left out, the first item takes its place:
+If the first value is left out, the first item takes its place.
+Here, `min` gives the smaller of two numbers:
 
 ```wren
 [5, 2, 4].reduce {|smallest, n| smallest.min(n) } // => 2

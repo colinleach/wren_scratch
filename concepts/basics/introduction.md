@@ -51,6 +51,7 @@ Garden.forgetful(3, 4) // => null
 
 `null` is the value that Wren uses for "nothing here".
 If a test says that it received `null`, look for a missing `return`.
+A message such as `Null does not implement '-(_)'.` often has the same cause, in a method that this one calls.
 
 The two ways do not mix: `return` is an error in a body on one line.
 

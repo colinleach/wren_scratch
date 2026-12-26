@@ -25,6 +25,7 @@
 
 - Make a list of the [code points][concept-code-points] of each name.
 - Only go as far as the shorter name reaches.
+  The [Numbers concept][concept-numbers] shows a method that gives the smaller of two numbers.
 - As soon as two code points differ, you know the answer.
 - What do you know if the loop comes to its end?
 
@@ -34,6 +35,7 @@
 - If they are equal, your method from task 4 decides.
 
 [concept-code-points]: https://exercism.org/tracks/wren/concepts/code-points
+[concept-numbers]: https://exercism.org/tracks/wren/concepts/numbers
 [concept-sequences]: https://exercism.org/tracks/wren/concepts/sequences
 [concept-sorting]: https://exercism.org/tracks/wren/concepts/sorting
 [ref-core-sort]: https://wren.io/modules/core/list.html#sort(),-sort(comparer)

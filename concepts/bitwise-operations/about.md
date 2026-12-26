@@ -53,7 +53,7 @@ Shifting to the left by one place doubles a number, and shifting to the right ha
 21 >> 2 // => 5
 ```
 
-`&` and `|` are not the same as `&&` and `||`, which are for `true` and `false`.
+`&` and `|` are not the same as `&&` and `||`, which are for `true` and `false`, as the [Booleans concept][concept-booleans] shows.
 A boolean has no bitwise operators:
 
 ```wren
@@ -104,7 +104,7 @@ Do not shift by 32 places or more: the result is not what you would expect.
 
 ## Order of operations
 
-From first to last: `~`, then `*` and `/`, then `+` and `-`, then the shifts, then `&`, `^` and `|`, and then the [comparisons][ref-guide-precedence], such as `==`:
+From first to last: `~`, then `*` and `/`, then `+` and `-`, then the shifts, then `&`, `^` and `|`, and then the [comparisons][ref-guide-precedence], such as `==`, which the [Conditionals concept][concept-conditionals] covers:
 
 ```wren
 1 + 2 << 1 // => 6
@@ -115,6 +115,8 @@ From first to last: `~`, then `*` and `/`, then `+` and `-`, then the shifts, th
 In C, Java and JavaScript, `==` comes before `&`, so the last example would need parentheses.
 Parentheses make any mixture of these operators easier to read.
 
+[concept-booleans]: https://exercism.org/tracks/wren/concepts/booleans
+[concept-conditionals]: https://exercism.org/tracks/wren/concepts/conditionals
 [ref-core-num]: https://wren.io/modules/core/num.html
 [ref-guide-precedence]: https://wren.io/syntax.html#precedence-and-associativity
 [wiki-binary]: https://en.wikipedia.org/wiki/Binary_number

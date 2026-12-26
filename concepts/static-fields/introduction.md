@@ -57,7 +57,7 @@ Visit.new()
 Visit.total // => 1
 ```
 
-The method `new` belongs to an object, so it has to write `Visit.total` to call the static getter, not just `total`.
+Inside a constructor, a name alone is looked up on the new object, so it has to write `Visit.total` to call the static getter, not just `total`.
 
 ## It lasts as long as the program
 

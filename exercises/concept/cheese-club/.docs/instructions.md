@@ -14,6 +14,7 @@ Every task can be solved without writing a loop.
 
 Complete the method `isEmphatic(ratings)`.
 It returns `true` if all the ratings are either 1 or 5, and `false` if not.
+Every customer has rated at least one cheese.
 
 ```wren
 CheeseClub.isEmphatic([2, 3, 4, 4, 1]) // => false

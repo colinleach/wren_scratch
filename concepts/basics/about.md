@@ -245,11 +245,17 @@ On the Exercism website, printed text is not shown.
 By convention, methods, parameters and variables are named in [camelCase][wiki-camel-case], as in `framedArea`, and classes start with a capital letter, as in `Lawn`.
 Most Wren code is indented by two spaces.
 
+Some words belong to the language, and cannot be used as names: `class`, `is`, `in`, `continue` and `foreign`, for example.
+The message is then `Expect variable name`.
+
 ## The exercise files
 
 Your solution goes in a file such as `lasagna.wren`, and the tests are in `lasagna.spec.wren`.
 The tests ask for your class by its name, so do not change the names in the file.
 You may add other methods to the class.
+
+On the Exercism website, all the tests are run.
+On your own computer, only the first one is run, until you change `skip.test` to `do.test` for the others.
 
 The body of each method in an exercise is a placeholder:
 

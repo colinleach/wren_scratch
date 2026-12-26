@@ -119,7 +119,7 @@ wantsNews || true // => true
 wantsNews == null ? true : wantsNews // => false
 ```
 
-Wren has no `??` or `?.`, which do these things in JavaScript and Kotlin.
+Wren has no `??` or `?.`, which do these things in JavaScript.
 
 ## When to use null
 

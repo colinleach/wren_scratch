@@ -36,7 +36,7 @@ There are no kinds of errors, as there are classes of exceptions in other langua
 The error is just the value that `abort` was given.
 It could be something else than a string, but a program that stops then shows no useful message, and the test runner of this track cannot deal with it, so always use a string.
 
-`Fiber.abort(null)` is a special case: it does not count as an error at all.
+`Fiber.abort(null)` is a special case: it does not count as an error at all, and the code after it is run as usual.
 
 ## Catching an error
 
@@ -86,13 +86,18 @@ A few things to remember:
 ## Errors that cannot be caught
 
 Mistakes that Wren finds before the program starts are *compile errors*.
-Examples are a missing brace, or a variable that does not exist.
+An example is a missing brace.
 Since nothing has run yet, no fiber can catch them.
+
+A misspelled name of a variable is a compile error too, if it is at the top level of the file or starts with a capital letter.
+In a method, a lowercase name that Wren does not know is a call on `this`, so it fails only when it is run, and `try()` does catch that error.
 
 ## Passing an error on
 
 `try()` catches every error, also those that you did not expect, such as a misspelled name of a method.
-If you can only deal with some of them, abort again with the message of the others, so that they are not lost:
+If you can only deal with some of them, abort again with the message of the others, so that they are not lost.
+The new message can also say more than the old one.
+This example keeps the message as it is:
 
 ```wren
 class Backup {
