@@ -422,6 +422,20 @@
           "sequences"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "plane-tickets",
+        "name": "Plane Tickets",
+        "uuid": "cca26121-e3e4-4320-9349-0b790865a566",
+        "difficulty": 6,
+        "concepts": [
+          "fibers"
+        ],
+        "prerequisites": [
+          "errors",
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1582,6 +1596,11 @@
       "uuid": "612aa5e6-f5f3-4616-925a-1a4aef4094f3",
       "slug": "custom-sequences",
       "name": "Custom Sequences"
+    },
+    {
+      "uuid": "c39301b6-4c07-4d21-9105-2bfa2c8525b1",
+      "slug": "fibers",
+      "name": "Fibers"
     }
   ],
   "key_features": [

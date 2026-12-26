@@ -117,4 +117,5 @@ style custom-sequences fill:#0f0
 
 errors -->|fibers| fibers["plane-tickets"]
 maps -->|fibers| fibers["plane-tickets"]
+style fibers fill:#0f0
 ```

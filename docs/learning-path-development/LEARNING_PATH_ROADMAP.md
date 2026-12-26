@@ -220,7 +220,7 @@ The user accepted the order of the concepts on 2026-12-26.
 - **Teaches**: `iterate` and `iteratorValue`, and what `for` does with them; extending `Sequence` to get `map`, `take` and the rest; sequences without an end
 - **Concept Exercise**: *Lucas Numbers* (`lucas-numbers`, existing story, from `../rust_scratch/exercises/concept/lucas-numbers`): the Lucas numbers as a sequence of their own
 
-### `fibers`
+### `fibers` ✅
 
 - **Prerequisites**: `errors`, `maps`
 - **Teaches**: `Fiber.yield` and `call`; fibers as generators; `isDone`, and calling a finished fiber; passing values in both directions; fibers taking turns, not running at the same time; `call` against `try`; a word on `transfer`

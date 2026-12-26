@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "A fiber can pause with \"Fiber.yield\", hand over a value, and go on later from the same place."
+}
